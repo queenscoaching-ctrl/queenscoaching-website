@@ -7,7 +7,7 @@ Rules: accurate to the Ontario curriculum, no invented statistics, results, test
 import os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from make_course_pages import SITE, e, shell, ld, crumbs_ld, breadcrumb, cta_band  # noqa: E402
+from make_course_pages import SITE, COURSES, e, shell, ld, crumbs_ld, breadcrumb, cta_band  # noqa: E402
 
 WA = "https://wa.me/16132976844"
 PUBLISHED = "2026-11-13"
@@ -151,7 +151,7 @@ GUIDES = [
             ("Can I take MHF4U and MCV4U at the same time?", "Ontario allows MHF4U to be taken before or at the same time as MCV4U. Schools decide on scheduling, so ask your guidance counsellor."),
             ("Can you help with MHF4U taken online or in summer school?", "Yes. We follow the same Ontario curriculum whether MHF4U is taken in day school, summer school or online."),
         ],
-        "related": [("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCR3U", "Grade 11 Functions", "/mcr3u-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/")],
+        "related": [("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCR3U", "Grade 11 Functions", "/mcr3u-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Online & summer MHF4U", "Guide", "/mhf4u-online-course-help/"), ("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/")],
     },
     {
         "slug": "exponent-laws-guide", "kind": "guide", "card": "Grade 9–11 Math", "published": "2026-11-15",
@@ -247,7 +247,7 @@ GUIDES = [
 <li><strong>Draw a picture for every word problem</strong> and write what each variable means.</li>
 <li><strong>Treat vectors as their own unit.</strong> Sketch in 3D, and keep a page of formulas for dot and cross products, lines and planes.</li>
 <li><strong>Do practice tests under time</strong> before every unit test and the final exam, then review every mistake.</li></ul>"""),
-            ("Should your teen take MCV4U if math feels hard?", """<p>If a program your teen is considering requires MCV4U, a hard MHF4U year is a reason to prepare, not a reason to drop the course. The usual fix is to close the specific gaps first, such as factoring, rational expressions or trig, in the summer or the first weeks of the semester. If no program on their list needs it, talk with the guidance counsellor about whether another Grade 12 course is a better fit, such as Data Management (MDM4U).</p>"""),
+            ("Should your teen take MCV4U if math feels hard?", """<p>If a program your teen is considering requires MCV4U, a hard MHF4U year is a reason to prepare, not a reason to drop the course. The usual fix is to close the specific gaps first, such as factoring, rational expressions or trig, in the summer or the first weeks of the semester. If no program on their list needs it, talk with the guidance counsellor about whether another Grade 12 course is a better fit, such as <a href="/mdm4u-data-management-tutor-ottawa/">Data Management (MDM4U)</a>.</p>"""),
             ("MCV4U and university", """<p>Many Ontario engineering programs, and many math, physical science, computer science and business programs, list MCV4U as a requirement. Some programs that do not require it still recommend it. Requirements differ by program and university, so always check each program's admission page. Our guide <a href="/grade-12-courses-for-university-ontario/">Which Grade 12 courses do I need for university?</a> explains how to plan.</p>"""),
             ("What parents can do", """<ul><li>Check which university programs your teen is considering and whether they list MCV4U.</li>
 <li>Ask which MHF4U unit felt hardest. That is usually where MCV4U trouble starts.</li>
@@ -273,7 +273,7 @@ GUIDES = [
             ("How Ontario university admission works", """<p>Ontario universities usually look at two things:</p>
 <ul><li><strong>Program prerequisites</strong>: specific Grade 12 University (U) or University/College (M) courses that a program requires, such as MCV4U for engineering.</li>
 <li><strong>An admission average</strong>: many universities calculate it from your six best Grade 12 U or M courses, including the required ones.</li></ul>
-<p>Grade 12 English (ENG4U) is required by almost every university program. The best place to check exact requirements is each university's admission page and the Ontario Universities' Info site (ouinfo.ca).</p>"""),
+<p>Grade 12 English (ENG4U) is required by almost every university program. Our guide <a href="/top-6-average-ontario-university/">How the top 6 average works</a> explains the calculation with an example. The best place to check exact requirements is each university's admission page and the Ontario Universities' Info site (ouinfo.ca).</p>"""),
             ("Courses engineering programs usually ask for", """<div class="table-wrap"><table class="compare"><thead><tr><th>Grade 12 course</th><th>Usually</th><th>Grade 11 course before it</th></tr></thead><tbody>
 <tr><td>ENG4U English</td><td>Required</td><td>ENG3U</td></tr>
 <tr><td><a href="/mhf4u-advanced-functions-tutor-ottawa/">MHF4U Advanced Functions</a></td><td>Required</td><td><a href="/mcr3u-functions-tutor-ottawa/">MCR3U Functions</a></td></tr>
@@ -309,7 +309,7 @@ GUIDES = [
             ("Can I take a Grade 12 course in summer school or online?", "Many students do. Some competitive programs look at when and how courses were taken, so check the program's admission page and talk with your guidance counsellor."),
             ("Does QueensCoaching help with course planning?", "We are a tutoring service, not a guidance office, but in the free assessment we can talk through which math and science courses lead where. Your school's guidance counsellor and each university are the official sources."),
         ],
-        "related": [("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/"), ("SBI4U", "Grade 12 Biology", "/sbi4u-biology-tutor-ottawa/"), ("Is MCV4U hard?", "Guide", "/is-mcv4u-hard/")],
+        "related": [("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/"), ("SBI4U", "Grade 12 Biology", "/sbi4u-biology-tutor-ottawa/"), ("Is MCV4U hard?", "Guide", "/is-mcv4u-hard/"), ("Top 6 average", "Guide", "/top-6-average-ontario-university/")],
     },
     {
         "slug": "chemistry-tutor-ottawa", "kind": "hub", "card": "Grade 11 & 12 Chemistry",
@@ -343,7 +343,7 @@ GUIDES = [
         "related": [("SCH3U", "Grade 11 Chemistry", "/sch3u-chemistry-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SCH4C", "College Chemistry", "/sch4c-college-chemistry-tutor-ottawa/"), ("SBI4U", "Grade 12 Biology", "/sbi4u-biology-tutor-ottawa/")],
     },
     {
-        "slug": "online-chemistry-tutor-ontario", "kind": "hub", "card": "Online Chemistry tutoring",
+        "slug": "online-chemistry-tutor-ontario", "kind": "hub", "online": True, "card": "Online Chemistry tutoring",
         "title": "Online Chemistry Tutor (Ontario Curriculum): SCH3U, SCH4U, SCH4C | QueensCoaching",
         "desc": "Live 1-on-1 online Chemistry tutoring for the Ontario curriculum: SCH3U, SCH4U and SCH4C, including students taking Chemistry through an online or summer school. Book a free assessment.",
         "h1": "Online Chemistry tutor for the Ontario curriculum",
@@ -364,7 +364,7 @@ GUIDES = [
             ("Do you tutor students outside Ontario?", "Yes. We coach students across Canada and abroad, including AP, IB and GCSE Chemistry, in their time zone."),
             ("How much does online Chemistry tutoring cost?", "Every student's needs are different, so we share pricing after the free assessment, along with a written plan."),
         ],
-        "related": [("SCH3U", "Grade 11 Chemistry", "/sch3u-chemistry-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SCH4C", "College Chemistry", "/sch4c-college-chemistry-tutor-ottawa/"), ("Chemistry", "Tutor in Ottawa", "/chemistry-tutor-ottawa/")],
+        "related": [("SCH3U", "Grade 11 Chemistry", "/sch3u-chemistry-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SCH4C", "College Chemistry", "/sch4c-college-chemistry-tutor-ottawa/"), ("Chemistry", "Tutor in Ottawa", "/chemistry-tutor-ottawa/"), ("Online tutoring", "All of Ontario", "/online-tutoring-ontario/")],
     },
     {
         "slug": "physics-tutor-ottawa", "kind": "hub", "card": "Grade 11 & 12 Physics", "eyebrow": "1-on-1 Physics tutoring", "service": "Physics tutoring",
@@ -399,7 +399,7 @@ GUIDES = [
             ("How much does Physics tutoring cost?", "Every student's needs are different, so we share pricing after the free assessment, along with a written plan."),
             ("Can you help with the Waterloo physics contest?", "Yes. We offer optional practice for the University of Waterloo Sir Isaac Newton (SIN) Exam for senior physics students."),
         ],
-        "related": [("SPH3U", "Grade 11 Physics", "/sph3u-physics-tutor-ottawa/"), ("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/"), ("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Math", "Tutor in Ottawa", "/math-tutor-ottawa/")],
+        "related": [("SPH3U", "Grade 11 Physics", "/sph3u-physics-tutor-ottawa/"), ("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/"), ("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Is SPH4U hard?", "Guide", "/is-sph4u-hard/"), ("Online Physics", "Ontario curriculum", "/online-physics-tutor-ontario/")],
     },
     {
         "slug": "math-tutor-ottawa", "kind": "hub", "card": "Grade 9–12 Math", "eyebrow": "1-on-1 Math tutoring", "service": "Math tutoring",
@@ -416,7 +416,7 @@ GUIDES = [
 <article class="card card-feature"><span class="tag">MHF4U</span><h3>Advanced Functions</h3><p>Logarithms, trig, polynomial and rational functions.</p><a class="card-link" href="/mhf4u-advanced-functions-tutor-ottawa/">View MHF4U →</a></article>
 <article class="card card-feature"><span class="tag">MCV4U</span><h3>Calculus &amp; Vectors</h3><p>Derivatives, optimization, vectors, lines and planes.</p><a class="card-link" href="/mcv4u-calculus-vectors-tutor-ottawa/">View MCV4U →</a></article>
 </div>
-<p>We also coach MFM2P, MBF3C, MDM4U (Data Management) and MAP4C. <a href="/courses/#math">See all Math courses</a>.</p>"""),
+<p>We also coach <a href="/mfm2p-grade-10-applied-math-tutor-ottawa/">MFM2P</a> (Grade 10 applied), MBF3C, <a href="/mdm4u-data-management-tutor-ottawa/">MDM4U</a> (Data Management) and MAP4C. <a href="/courses/#math">See all Math courses</a>.</p>"""),
             ("How we coach Math", """<p>High school math is a ladder: each course stands on the one before. A student struggling in Grade 11 Functions is often missing a Grade 9 or 10 skill, like integers, exponent laws or factoring. We fix the basics while we cover the curriculum:</p>
 <ul><li>A free assessment with a foundations check, shared with parents</li>
 <li>A written plan within 24 hours: the gaps to close and the course to cover</li>
@@ -443,24 +443,499 @@ GUIDES = [
             ("How much does Math tutoring cost?", "Every student's needs are different, so we share pricing after the free assessment, along with a written plan."),
             ("Can you help with Waterloo math contests?", "Yes. We offer optional practice for University of Waterloo math contests such as the Euclid Contest for Grade 12 students."),
         ],
-        "related": [("MTH1W", "Grade 9 Math", "/mth1w-grade-9-math-tutor-ottawa/"), ("MPM2D", "Grade 10 Math", "/mpm2d-math-tutor-ottawa/"), ("MCR3U", "Grade 11 Functions", "/mcr3u-functions-tutor-ottawa/"), ("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Physics", "Tutor in Ottawa", "/physics-tutor-ottawa/")],
+        "related": [("MTH1W", "Grade 9 Math", "/mth1w-grade-9-math-tutor-ottawa/"), ("MPM2D", "Grade 10 Math", "/mpm2d-math-tutor-ottawa/"), ("MCR3U", "Grade 11 Functions", "/mcr3u-functions-tutor-ottawa/"), ("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Online Math", "Ontario curriculum", "/online-math-tutor-ontario/"), ("Physics", "Tutor in Ottawa", "/physics-tutor-ottawa/")],
+    },
+    {
+        "slug": "online-tutoring-ontario", "kind": "hub", "online": True, "card": "Online across Ontario",
+        "eyebrow": "Live 1-on-1 online tutoring", "service": "Online tutoring", "crumb": ("Areas", "/areas/"), "active": "Areas",
+        "title": "Online Tutoring in Ontario: Grade 9–12 Math & Science by Course Code | QueensCoaching",
+        "desc": "Live 1-on-1 online tutoring for Ontario Grade 9–12 Math, Chemistry, Biology and Physics, taught by course code: MHF4U, MCV4U, SCH4U, SPH4U, SBI4U and more. For day school, online and summer school students. Book a free assessment.",
+        "h1": "Online tutoring in Ontario: Grade 9–12 Math &amp; Science",
+        "sub": "Live 1-on-1 coaching by video, matched to your child's exact Ontario course code, wherever you live in the province. In-person coaching is also available in Ottawa.",
+        "answer": "QueensCoaching offers live 1-on-1 online tutoring for Ontario Grade 9–12 Math and Science, taught by course code so every session matches what your child is learning at school. Sessions run by video with a shared whiteboard. Every student starts with a free assessment and gets a written plan within 24 hours.",
+        "sections": [
+            ("Who online tutoring is for", """<p>Online coaching works for any Ontario high school student with a laptop or tablet, but most of the families who contact us fit one of these situations:</p>
+<ul><li><strong>Grade 11 and 12 students heading to university</strong>, in the courses that programs ask for most: <a href="/mhf4u-advanced-functions-tutor-ottawa/">MHF4U</a>, <a href="/mcv4u-calculus-vectors-tutor-ottawa/">MCV4U</a>, <a href="/sch4u-chemistry-tutor-ottawa/">SCH4U</a>, <a href="/sph4u-physics-tutor-ottawa/">SPH4U</a> and <a href="/sbi4u-biology-tutor-ottawa/">SBI4U</a>.</li>
+<li><strong>Students taking a credit through an online or summer school</strong>, who have the course material but less live teaching.</li>
+<li><strong>IB and AP students</strong> who need help with both the Ontario course and the extra depth of their program.</li>
+<li><strong>Families anywhere in Ontario</strong>, from the GTA and Hamilton to London, Kingston and the north, plus Ontario students living abroad.</li></ul>
+<p>Every session is online and 1-on-1: one coach, one student, on a live video call. We do not run offices outside Ottawa.</p>"""),
+            ("How a live online session works", """<ol><li><strong>Before the session</strong>, your teen shares what is coming up: the unit, a homework set, or the date of the next test.</li>
+<li><strong>During the session</strong>, we work on a shared whiteboard. Your teen writes the steps, and the coach can see each line as it happens, so small errors are caught early instead of on the test.</li>
+<li><strong>Gaps get fixed on the spot.</strong> If a Grade 12 question breaks down because of a Grade 10 skill, such as factoring or balancing equations, we stop and rebuild that skill. We fix the basics while we cover the curriculum.</li>
+<li><strong>After the session</strong>, personalized digital notes and practice questions are sent, so there is a clear record of what was covered. Stationery is shipped within Canada.</li>
+<li><strong>Parents stay informed</strong> with a monthly progress note.</li></ol>"""),
+            ("Every Ontario course we coach online", """<p>We teach by Ontario course code, so sessions follow the same expectations as your teen's school, whether that is a public, Catholic, private, online or summer school. Each course page lists the units and the earlier skills we check:</p>
+{{ONLINE_COURSES}}
+<p style="margin-top:16px">We also coach MBF3C, MCF3M, MAP4C, SCH4C, SBI3C, SPH4C and Grade 9 Science (SNC1W) online, plus IB, AP and SAT Math and Science.</p>"""),
+            ("Online tutoring by subject and city", """<p>These pages go deeper into each subject, or answer questions families in a particular city ask us:</p>
+{{ONLINE_HUBS}}"""),
+            ("Why online works well for Grade 11 and 12", """<p>Grade 11 and 12 is when marks start to count for university applications, and it is also when timetables are busiest. Online coaching helps in practical ways:</p>
+<ul><li><strong>No travel time.</strong> A session can fit between practice and dinner, which makes a steady weekly routine easier to keep.</li>
+<li><strong>Shorter, more frequent sessions</strong> are possible before a big unit test or the final exam.</li>
+<li><strong>Everything is written down.</strong> Digital notes and whiteboard work make it easy to review before the exam.</li>
+<li><strong>The right course, not just the right subject.</strong> Many students cannot find a local tutor who knows MCV4U vectors or SCH4U equilibrium in detail. Online, location does not limit that choice.</li></ul>
+<p>Not sure which Grade 12 courses your teen needs? See <a href="/grade-12-courses-for-university-ontario/">Which Grade 12 courses do I need for university?</a> and <a href="/top-6-average-ontario-university/">How the top 6 average works</a>.</p>"""),
+            ("Taking a course online or in summer school?", """<p>Many Ontario students take a credit through an online or summer school to free up their timetable, take a course their school does not offer, or improve a mark. These courses follow the same curriculum, often in less time and with less live teaching. We tutor alongside them. QueensCoaching is a tutoring service and does not grant credits: the credit always comes from the student's school. Our guide <a href="/mhf4u-online-course-help/">Taking MHF4U online or in summer school?</a> explains how to keep up.</p>"""),
+            ("Live in Ottawa?", """<p>Families in Ottawa can choose online sessions or in-person coaching. See <a href="/areas/">the Ottawa areas we serve</a>, including <a href="/tutor-kanata-ottawa/">Kanata</a>, <a href="/tutor-barrhaven-ottawa/">Barrhaven</a> and <a href="/tutor-orleans-ottawa/">Orléans</a>.</p>"""),
+            ("What parents can do", """<ul><li>Set up a quiet spot with a laptop or tablet, a camera and a reliable connection. A stylus or writing tablet makes the whiteboard easier, but it is not required.</li>
+<li>Share the course outline or the school's unit schedule, so sessions can plan ahead of each test.</li>
+<li>Read our guide <a href="/how-to-choose-a-tutor/">How to choose a tutor</a> for the questions worth asking any tutor, including us.</li>
+<li>Book a free assessment. We check the foundations your teen's course depends on and send a written plan within 24 hours.</li></ul>"""),
+        ],
+        "faq": [
+            ("Do you tutor students anywhere in Ontario?", "Yes. Online sessions are available to students anywhere in Ontario, across Canada and abroad. In-person coaching is available in Ottawa only."),
+            ("What does my teen need for online sessions?", "A laptop or tablet with a camera and microphone, and a reliable internet connection. A stylus or writing tablet helps with the shared whiteboard but is not required."),
+            ("Can sessions follow my child's school schedule and tests?", "Yes. We teach by Ontario course code and plan around your teen's own unit tests, assignments and final exam dates."),
+            ("How much does online tutoring cost?", "Every student's needs are different, so we share pricing after the free assessment, along with a written plan."),
+        ],
+        "related": [("Online Math", "Ontario curriculum", "/online-math-tutor-ontario/"), ("Online Chemistry", "Ontario curriculum", "/online-chemistry-tutor-ontario/"), ("Online Physics", "Ontario curriculum", "/online-physics-tutor-ontario/"), ("Top 6 average", "Guide", "/top-6-average-ontario-university/"), ("Areas", "Ottawa in person", "/areas/")],
+    },
+    {
+        "slug": "online-math-tutor-ontario", "kind": "hub", "online": True, "card": "Online Math tutoring",
+        "eyebrow": "Live 1-on-1 online Math tutoring", "service": "Math tutoring",
+        "title": "Online Math Tutor (Ontario Curriculum): MHF4U, MCV4U, MCR3U & More | QueensCoaching",
+        "desc": "Live 1-on-1 online Math tutoring for the Ontario curriculum, Grade 9 to 12: MTH1W, MPM2D, MFM2P, MCR3U, MHF4U, MCV4U and MDM4U, including online and summer school courses. Book a free assessment.",
+        "h1": "Online Math tutor for the Ontario curriculum",
+        "sub": "Live 1-on-1 Grade 9–12 Math coaching by video, from MTH1W to Calculus and Vectors, for students anywhere in Ontario, including students taking math through an online or summer school.",
+        "answer": "QueensCoaching offers live 1-on-1 online Math tutoring that follows the Ontario curriculum course by course, from Grade 9 MTH1W to Grade 12 MHF4U, MCV4U and MDM4U. Students work every step on a shared whiteboard, so the coach can see exactly where a solution goes wrong, and every student starts with a free assessment.",
+        "sections": [
+            ("How online math sessions work", """<ul><li><strong>Every line is visible.</strong> Your teen writes each step on a shared whiteboard. In math, most lost marks come from one wrong line, such as a sign error or a factoring slip, and seeing the work live is how we find it.</li>
+<li><strong>Explain, then practise.</strong> The coach models one question, your teen does the next one, and then a harder one without help.</li>
+<li><strong>Personalized digital notes</strong> for every unit, with worked examples written for your teen's gaps, and stationery shipped within Canada.</li>
+<li><strong>Practice tests</strong> before every unit test and the final exam, in the style your teen's teacher uses.</li></ul>"""),
+            ("Which math course leads where", """<p>Ontario high school math is a ladder, and a gap on one rung shows up on the next. This table shows the usual pathway:</p>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Course</th><th>Usual prerequisite</th><th>Usually leads to</th></tr></thead><tbody>
+<tr><td><a href="/mth1w-grade-9-math-tutor-ottawa/">MTH1W</a> Grade 9 Math</td><td>Grade 8 Math</td><td>MPM2D or MFM2P</td></tr>
+<tr><td><a href="/mpm2d-math-tutor-ottawa/">MPM2D</a> Grade 10 Math (academic)</td><td>MTH1W</td><td>MCR3U or MCF3M</td></tr>
+<tr><td><a href="/mfm2p-grade-10-applied-math-tutor-ottawa/">MFM2P</a> Grade 10 Math (applied)</td><td>MTH1W</td><td>MBF3C or MCF3M</td></tr>
+<tr><td><a href="/mcr3u-functions-tutor-ottawa/">MCR3U</a> Grade 11 Functions</td><td>MPM2D</td><td>MHF4U and MDM4U</td></tr>
+<tr><td><a href="/mhf4u-advanced-functions-tutor-ottawa/">MHF4U</a> Advanced Functions</td><td>MCR3U (or MCT4C)</td><td>MCV4U and university programs</td></tr>
+<tr><td><a href="/mcv4u-calculus-vectors-tutor-ottawa/">MCV4U</a> Calculus &amp; Vectors</td><td>MHF4U, before or at the same time</td><td>Engineering, math and physical science programs</td></tr>
+<tr><td><a href="/mdm4u-data-management-tutor-ottawa/">MDM4U</a> Data Management</td><td>MCR3U or MCF3M</td><td>Many business, health and social science programs</td></tr>
+</tbody></table></div>
+<p>Schools can make exceptions, so check with your guidance counsellor before changing pathways.</p>"""),
+            ("Taking math through an online or summer school?", """<p>MHF4U, MCV4U and MDM4U are among the courses Ontario students most often take online or in summer school, usually to fit a busy Grade 12 timetable or to improve a mark. The content is the same curriculum, but there is usually less live teaching, and summer courses move much faster. Students who do well treat it like a class with fixed times, and get help as soon as a unit feels shaky. Read <a href="/mhf4u-online-course-help/">Taking MHF4U online or in summer school? How to keep up</a>.</p>
+<p>QueensCoaching is a tutoring service and does not grant credits. The credit always comes from the student's school.</p>"""),
+            ("A quick example of what we look for", """<p>Here is a typical MCR3U question: solve 2<sup>x+1</sup> = 32.</p>
+<ol><li>Write 32 as a power of 2: 32 = 2<sup>5</sup>.</li>
+<li>So 2<sup>x+1</sup> = 2<sup>5</sup>, and the exponents must be equal: x + 1 = 5.</li>
+<li>x = 4. Check: 2<sup>4+1</sup> = 2<sup>5</sup> = 32. ✓</li></ol>
+<p>Students who get this wrong rarely misunderstand exponential equations. Usually they do not recognize 32 as 2<sup>5</sup>, or they are unsure of the exponent laws. That is a Grade 9 or 10 skill, and it is exactly the kind of gap the free assessment finds. See our <a href="/exponent-laws-guide/">exponent laws guide</a>.</p>"""),
+            ("Math courses we coach online", """<div class="pills"><a class="pill" href="/mth1w-grade-9-math-tutor-ottawa/"><strong>MTH1W</strong> Grade 9 Math</a><a class="pill" href="/mpm2d-math-tutor-ottawa/"><strong>MPM2D</strong> Grade 10 Math</a><a class="pill" href="/mfm2p-grade-10-applied-math-tutor-ottawa/"><strong>MFM2P</strong> Grade 10 Applied Math</a><a class="pill" href="/mcr3u-functions-tutor-ottawa/"><strong>MCR3U</strong> Grade 11 Functions</a><a class="pill" href="/mhf4u-advanced-functions-tutor-ottawa/"><strong>MHF4U</strong> Advanced Functions</a><a class="pill" href="/mcv4u-calculus-vectors-tutor-ottawa/"><strong>MCV4U</strong> Calculus &amp; Vectors</a><a class="pill" href="/mdm4u-data-management-tutor-ottawa/"><strong>MDM4U</strong> Data Management</a><span class="pill">MBF3C, MCF3M, MAP4C</span><span class="pill">IB, AP &amp; SAT Math</span></div>
+<p>Live in Ottawa? We also coach in person: see <a href="/math-tutor-ottawa/">Math tutor in Ottawa</a>. For every subject we teach online, see <a href="/online-tutoring-ontario/">Online tutoring in Ontario</a>.</p>"""),
+            ("What parents can do", """<ul><li>Ask your teen to show you their last test and point to the first line where a lost-mark question went wrong. That line usually names the gap.</li>
+<li>Check that the math course on the timetable leads where your teen wants to go, using the table above and each program's admission page.</li>
+<li>If a course is online or in summer school, agree on fixed weekly study times from the first day.</li>
+<li>Book a free assessment. We check the earlier skills your teen's course depends on and send a written plan within 24 hours.</li></ul>"""),
+        ],
+        "faq": [
+            ("Can you help with an online MHF4U or MCV4U credit course?", "Yes. We tutor students taking Ontario math courses through online and summer schools, following the same curriculum. We do not grant credits; the credit comes from the student's school."),
+            ("How do you see my child's work online?", "Your teen writes on a shared whiteboard during the live session, so the coach sees every step as it is written. A stylus or writing tablet helps but is not required."),
+            ("Do you coach IB, AP or SAT math online?", "Yes. We coach IB Math, AP Calculus and SAT Math online, alongside the Ontario courses."),
+            ("How much does online Math tutoring cost?", "Every student's needs are different, so we share pricing after the free assessment, along with a written plan."),
+        ],
+        "related": [("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("MDM4U", "Data Management", "/mdm4u-data-management-tutor-ottawa/"), ("Online tutoring", "All of Ontario", "/online-tutoring-ontario/"), ("Math", "Tutor in Ottawa", "/math-tutor-ottawa/")],
+    },
+    {
+        "slug": "how-to-prepare-for-january-exams", "kind": "guide", "card": "Exam preparation", "published": "2026-12-01",
+        "title": "How to Prepare for January Exams: Grade 9–12 Math & Science (Ontario) | QueensCoaching",
+        "desc": "A step-by-step plan to prepare for January exams in Ontario Grade 9–12 Math, Chemistry, Biology and Physics: when to start, a four-week schedule, how to study each subject, and the mistakes that cost marks.",
+        "h1": "How to prepare for January exams (Grade 9–12 Math &amp; Science)",
+        "sub": "A practical plan for Ontario students and parents: when to start, how to split the work over four weeks, how to study each subject, and what to avoid.",
+        "answer": "Start about four weeks before the first exam, list every unit in the course, and review the weakest units first in short daily sessions that end with practice questions, not rereading. Finish with at least one full practice exam under time. Exam dates and formats vary by school board and school, so begin by checking your teen's own schedule.",
+        "sections": [
+            ("When are January exams in Ontario?", """<p>There is no single date. In semestered high schools, first-semester courses usually finish in late January or early February, and the final evaluation happens then. Each school board and school sets its own schedule and format:</p>
+<ul><li>Some courses have a traditional sit-down exam.</li>
+<li>Others use a final assessment written in class, a performance task or a culminating project instead.</li>
+<li>Non-semestered schools and schools with other timetable models may not have January exams at all.</li></ul>
+<p>Under Ontario's assessment policy, <em>Growing Success</em>, 30% of a Grade 9–12 course mark is based on a final evaluation such as an exam, performance or other task near the end of the course, and 70% on work during the term. Your teen's course outline says exactly how that 30% is split, so read it first.</p>"""),
+            ("Step 1: Make a list of every unit", """<p>Use the course outline, the unit tests and the notes. Write every unit down, then rate each one: green (comfortable), yellow (shaky) or red (lost marks or does not understand). Add the date of the exam and any culminating task due before it.</p>
+<p>Be honest with the colours. Red units are where the most marks can be gained, and they are usually the ones students want to avoid. In math and science, a red unit early in the course often explains a yellow unit later. For example, weak stoichiometry in <a href="/sch3u-chemistry-tutor-ottawa/">SCH3U</a> makes the solutions and gases units harder, and weak factoring in <a href="/mpm2d-math-tutor-ottawa/">MPM2D</a> makes quadratics harder.</p>"""),
+            ("Step 2: Follow a four-week plan", """<div class="table-wrap"><table class="compare"><thead><tr><th>Week</th><th>Focus</th><th>What it looks like</th></tr></thead><tbody>
+<tr><td>4 weeks out</td><td>Red units</td><td>Relearn one red unit at a time: short notes, then 10–15 practice questions. Ask the teacher about anything still unclear.</td></tr>
+<tr><td>3 weeks out</td><td>Yellow units</td><td>Practise each yellow unit with old tests and textbook review questions. Keep a list of every mistake and why it happened.</td></tr>
+<tr><td>2 weeks out</td><td>Mixed practice</td><td>Mix questions from all units, because the exam will. Revisit the mistake list.</td></tr>
+<tr><td>Final week</td><td>Exam conditions</td><td>Write at least one full practice exam under time, mark it, and fix the gaps it shows. Sleep normally the night before.</td></tr>
+</tbody></table></div>
+<p>Forty-five to sixty minutes a day per exam subject is plenty for most students if the time is spent on questions. A student with three exams can rotate subjects day by day.</p>"""),
+            ("Step 3: Study each subject the right way", """<ul><li><strong>Math:</strong> redo questions without looking at the solution, then check. Reading worked solutions feels productive but does not prepare you to start a question alone. Time yourself on mixed sets.</li>
+<li><strong>Chemistry:</strong> make a one-page sheet of formulas and conversions, and practise multi-step calculations such as stoichiometry, concentration and gas laws until the steps are automatic. Write units on every number.</li>
+<li><strong>Biology:</strong> use active recall. Close the notes and draw the process from memory, such as cellular respiration or protein synthesis, then check what was missed. Practise long-answer questions out loud.</li>
+<li><strong>Physics:</strong> for every problem, draw a diagram, list the known values, choose the equation, solve, and check the units. Most physics errors come from skipping the first two steps.</li></ul>"""),
+            ("Step 4: Prepare for exam day", """<ol><li>Find out what is allowed: a formula sheet, a data booklet, a specific calculator. Practise with exactly that.</li>
+<li>Know the format: how many sections, how many marks, and how much is multiple choice versus full solutions.</li>
+<li>Plan your time: a quick look at the whole exam, easy marks first, then the long questions.</li>
+<li>Show your work. In Ontario courses, partial marks for correct steps can add up even when the final answer is wrong.</li>
+<li>Leave five minutes to check units, signs and whether each answer is reasonable.</li></ol>"""),
+            ("Common mistakes that cost marks", """<ul><li><strong>Rereading notes instead of doing questions.</strong> It feels like studying, but exams test whether you can do the question.</li>
+<li><strong>Only reviewing favourite units.</strong> The red units are where the marks are.</li>
+<li><strong>Starting a few days before.</strong> A semester of math or science does not fit into one weekend.</li>
+<li><strong>Late-night cramming.</strong> Sleep is when memory consolidates. Tired students make more careless errors.</li>
+<li><strong>Ignoring the exam format.</strong> Students who have never practised under time often run out of it.</li></ul>"""),
+            ("What parents can do", """<ul><li>Ask for the exam schedule and the course outlines early in December, and put the dates on the family calendar.</li>
+<li>Help your teen do the green, yellow and red rating, then look at the plan together once a week. You do not need to know the content to ask "Which unit did you practise today?"</li>
+<li>Protect sleep and a regular routine in exam weeks.</li>
+<li>If a red unit is from earlier grades, such as fractions, algebra or the mole, get help early. That is exactly what we fix: we find the gap and close it while reviewing the course.</li>
+<li>See our <a href="/exam-prep/">exam prep page</a>, or book a free assessment for a written exam plan within 24 hours.</li></ul>"""),
+        ],
+        "faq": [
+            ("How much is the January exam worth?", "In Ontario, 30% of a Grade 9–12 course mark comes from final evaluations near the end of the course. That may be one exam or an exam plus another task. The course outline shows the exact split."),
+            ("My teen's school has no January exams. Do they still need to review?", "Usually yes. Most courses still have a final assessment or culminating task, and the next course in the sequence builds on this one, so reviewing weak units pays off either way."),
+            ("How early should we start preparing?", "About four weeks before the first exam works for most students. If several units are weak, start earlier, ideally right after the winter break begins or before."),
+            ("Can you help with just exam preparation?", "Yes. Many students come to us for exam preparation only. We start with a free assessment to find the weak units, then build a review plan around the exam date."),
+        ],
+        "related": [("Exam Prep", "January & June", "/exam-prep/"), ("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("MTH1W", "Grade 9 Math", "/mth1w-grade-9-math-tutor-ottawa/"), ("Is SPH4U hard?", "Guide", "/is-sph4u-hard/")],
+    },
+    {
+        "slug": "mhf4u-online-course-help", "kind": "guide", "card": "Online & summer MHF4U", "published": "2026-12-01",
+        "title": "Taking MHF4U Online or in Summer School? How to Keep Up | QueensCoaching",
+        "desc": "Taking Advanced Functions (MHF4U) through an online or summer school? What is different, a weekly plan that works, the MCR3U skills to refresh first, warning signs of falling behind, and how it fits university plans.",
+        "h1": "Taking MHF4U online or in summer school? How to keep up",
+        "sub": "A practical guide for Ontario students and parents: what changes when Advanced Functions is online or compressed into the summer, and the habits that keep students on track.",
+        "answer": "Online and summer MHF4U follow the same Ontario curriculum as day school, usually with less live teaching and, in summer, far less time. The students who keep up set fixed study times, refresh their Grade 11 Functions skills in the first week, and get help as soon as a unit feels shaky instead of waiting for the final. QueensCoaching tutors alongside these courses but does not grant credits; the credit comes from the student's school.",
+        "sections": [
+            ("Why students take MHF4U online or in summer", """<p>Advanced Functions is one of the courses Ontario students most often take outside regular day school. Common reasons include:</p>
+<ul><li><strong>Making room in Grade 12</strong> for MCV4U, which needs MHF4U before it or at the same time.</li>
+<li><strong>Lightening a heavy semester</strong> that already has SCH4U, SPH4U or SBI4U.</li>
+<li><strong>Fixing a timetable conflict</strong> or taking a course the home school cannot offer that semester.</li>
+<li><strong>Retaking the course</strong> to strengthen understanding or improve a mark.</li></ul>
+<p>Any of these can work well. The course content is the same: the four strands of exponential and logarithmic, trigonometric, polynomial and rational functions, and characteristics of functions. See the <a href="/mhf4u-advanced-functions-tutor-ottawa/">MHF4U course page</a> for the full list.</p>"""),
+            ("What is different about online and summer MHF4U?", """<div class="table-wrap"><table class="compare"><thead><tr><th></th><th>Day school</th><th>Online (often self-paced)</th><th>Summer school</th></tr></thead><tbody>
+<tr><td><strong>Live teaching</strong></td><td>Daily lessons</td><td>Often limited; mostly reading and videos</td><td>Daily, but compressed</td></tr>
+<tr><td><strong>Pace</strong></td><td>One semester</td><td>Set by the student within the school's rules</td><td>A few weeks</td></tr>
+<tr><td><strong>Main risk</strong></td><td>Falling behind on one unit</td><td>Putting it off, then rushing</td><td>No time to recover from one bad unit</td></tr>
+<tr><td><strong>Final evaluation</strong></td><td>Set by the school</td><td>Set by the school; may be supervised</td><td>Set by the school</td></tr>
+</tbody></table></div>
+<p>Rules about deadlines, proctored tests and the final exam differ between schools, so read the course information carefully on day one.</p>"""),
+            ("A weekly routine that keeps you on track", """<ol><li><strong>Fix your study times.</strong> Put MHF4U in the calendar on set days and times, as if it were a class. For a self-paced course, that is the single most important habit.</li>
+<li><strong>Work in a loop:</strong> read or watch the lesson, write short notes in your own words, do the practice questions, then check them.</li>
+<li><strong>Mark every question you could not start</strong> and bring the list to your teacher or tutor that week, not at the end of the unit.</li>
+<li><strong>Do a weekly checkpoint.</strong> Ten mixed questions from all lessons so far, without notes.</li>
+<li><strong>Stay ahead of the deadlines.</strong> Aim to finish each unit a few days before the school's due date, so one hard week does not become a crisis.</li></ol>"""),
+            ("The MCR3U skills to refresh first", """<p>MHF4U assumes Grade 11 Functions is solid, and in a short or self-paced course there is little time to review. Spend the first week on these:</p>
+<ul><li><strong>Factoring</strong>, including common factors, trinomials and difference of squares. Polynomial and rational functions depend on it.</li>
+<li><strong>Exponent laws.</strong> Logarithms are built on them. See our <a href="/exponent-laws-guide/">exponent laws guide</a>.</li>
+<li><strong>Transformations</strong> of functions: stretches, reflections and shifts. Every MHF4U graph uses them.</li>
+<li><strong>Trigonometry</strong>: special triangles, the CAST rule and sinusoidal graphs. These lead directly to radians and trig identities.</li></ul>
+<p>A quick self-check: can your teen solve 2<sup>x+1</sup> = 32 (answer: x = 4) and factor x<sup>2</sup> − 5x + 6 = (x − 2)(x − 3) without help? If not, start there.</p>"""),
+            ("Signs you are falling behind", """<ul><li>More than a week without logging in to a self-paced course</li>
+<li>Skipping practice questions and going straight to the next lesson</li>
+<li>Unit tests feel like guesswork, even after reviewing the notes</li>
+<li>The logarithms or trig identities unit is taking twice as long as planned</li>
+<li>Stress building as the end date gets close</li></ul>
+<p>Each of these is easier to fix in week two than in the final week.</p>"""),
+            ("Does an online or summer MHF4U affect university plans?", """<p>For most students, the credit counts like any other Grade 12 U course and can be part of the <a href="/top-6-average-ontario-university/">top 6 average</a>. Some programs and universities have their own rules about when and how prerequisite courses are taken, or about repeated courses. Check each program on ouinfo.ca and the university's own admission page, and confirm with your guidance counsellor before choosing the online or summer route. See also <a href="/grade-12-courses-for-university-ontario/">Which Grade 12 courses do I need for university?</a></p>"""),
+            ("What parents can do", """<ul><li>Ask to see the course calendar or deadlines in the first week, and agree on fixed study times together.</li>
+<li>Check progress once a week: how many lessons are done, and what was hard.</li>
+<li>Watch for avoidance. A teen who stops talking about the course is often stuck.</li>
+<li>Line up help early. We tutor alongside online and summer MHF4U, follow the same curriculum, and send a written plan within 24 hours of a free assessment.</li></ul>"""),
+        ],
+        "faq": [
+            ("Is online MHF4U harder than taking it in class?", "The content is the same. Many students find online harder to manage because there is less live teaching and more self-discipline needed. With a fixed routine and help when stuck, it works well."),
+            ("How long does summer school MHF4U take?", "It depends on the school, but summer courses are much shorter than a semester, usually a matter of weeks. Check the dates and daily hours with the school offering it."),
+            ("Can you help if my child's MHF4U course is self-paced?", "Yes. We help students set a schedule, teach the lessons they find hard, and review before each test, following the Ontario curriculum."),
+            ("Does QueensCoaching give the MHF4U credit?", "No. QueensCoaching is a tutoring service. The credit always comes from the student's school, whether that is a day school, online school or summer school."),
+        ],
+        "related": [("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("Is MHF4U hard?", "Guide", "/is-mhf4u-hard/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Online Math", "Ontario curriculum", "/online-math-tutor-ontario/"), ("Top 6 average", "Guide", "/top-6-average-ontario-university/")],
+    },
+    {
+        "slug": "top-6-average-ontario-university", "kind": "guide", "card": "University admission", "published": "2026-12-01",
+        "title": "How the Top 6 Average Works for Ontario University Admission | QueensCoaching",
+        "desc": "How Ontario universities calculate a top 6 admission average from Grade 12 U and M courses, why required courses always count, a worked example, how repeated and summer courses may be treated, and where to check official requirements.",
+        "h1": "How the top 6 average works for Ontario university admission",
+        "sub": "A plain-English guide for Ontario families: which courses count, why the required ones matter most, a worked example, and where to confirm the details for each program.",
+        "answer": "Most Ontario universities calculate an admission average from a student's six best Grade 12 University (U) or University/College (M) courses, and the courses a program requires must be part of those six. Details differ by university and program, such as how repeated, summer or online courses are treated. Always confirm on ouinfo.ca, each university's admission page and with your guidance counsellor.",
+        "sections": [
+            ("What is the top 6 average?", """<p>When a student applies to an Ontario university through the Ontario Universities' Application Centre (OUAC), the university looks at their Grade 12 courses. Most programs build an admission average from six Grade 12 courses:</p>
+<ul><li><strong>The required courses</strong> for that program, such as ENG4U plus MHF4U and MCV4U for engineering. These always count, even if they are not the student's highest marks.</li>
+<li><strong>The best remaining 4U or 4M courses</strong> to make six in total.</li></ul>
+<p>Grade 12 College (C) and Workplace (E) courses usually do not count toward a university average. Because every program has different required courses, the same student can have a different average for each program they apply to.</p>"""),
+            ("A worked example", """<p>Here is an example with made-up marks, to show how the calculation works. It is not a real admission range.</p>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Course</th><th>Mark</th></tr></thead><tbody>
+<tr><td>ENG4U English</td><td>84</td></tr><tr><td>MHF4U Advanced Functions</td><td>88</td></tr><tr><td>MCV4U Calculus &amp; Vectors</td><td>79</td></tr>
+<tr><td>SCH4U Chemistry</td><td>82</td></tr><tr><td>SPH4U Physics</td><td>86</td></tr><tr><td>SBI4U Biology</td><td>90</td></tr>
+<tr><td>MDM4U Data Management</td><td>93</td></tr><tr><td>A 4U history elective</td><td>91</td></tr>
+</tbody></table></div>
+<p><strong>For a program requiring ENG4U, MHF4U, MCV4U, SCH4U and SPH4U</strong> (typical of engineering): the five required courses add to 84 + 88 + 79 + 82 + 86 = 419. The best remaining course is MDM4U at 93. Total 512 ÷ 6 = <strong>85.3</strong>.</p>
+<p><strong>For a program requiring only ENG4U and MHF4U:</strong> 84 + 88 = 172, plus the best four others, 93 + 91 + 90 + 86 = 360. Total 532 ÷ 6 = <strong>88.7</strong>.</p>
+<p>Same student, same marks, a difference of more than three points. The 79 in MCV4U is the reason: a required course counts even when it is the lowest mark. This is why the required courses deserve the most attention.</p>"""),
+            ("When do universities look at marks?", """<p>Ontario universities often make early offers using Grade 11 final marks and whatever Grade 12 marks are available, such as first-semester finals or midterm marks, then confirm offers once final Grade 12 marks arrive. Offers usually depend on keeping marks up through the end of the year. Each university explains its own timing on its admission pages.</p>"""),
+            ("Repeated, summer and online courses", """<p>Policies differ. Some universities use the highest mark when a course is repeated; others may consider the first attempt, or look more closely for competitive programs. Some programs pay attention to when and where a required course was taken. A course taken in summer or online usually counts like any other 4U or 4M credit, but if your teen plans to take a required course that way, check each program's rules first and talk with the guidance counsellor. Our guide <a href="/mhf4u-online-course-help/">Taking MHF4U online or in summer school?</a> covers the practical side.</p>"""),
+            ("Is the average the only thing that matters?", """<p>For many programs, the average and the required courses are the main factors. Some competitive programs also ask for a supplementary application, essays, interviews or portfolios, or weigh specific courses more heavily. A few programs calculate their average differently. ouinfo.ca lists each program's requirements and typical admission ranges, and the university's own page has the final word.</p>"""),
+            ("How students can strengthen their top 6", """<ul><li><strong>Protect the required courses.</strong> They cannot be dropped from the average, so they are where extra help pays off most. See <a href="/is-mcv4u-hard/">Is MCV4U hard?</a> and <a href="/is-sph4u-hard/">Is SPH4U hard?</a></li>
+<li><strong>Take one or two extra 4U or 4M courses</strong> in subjects where your teen is strong, so the best-remaining slots have good options.</li>
+<li><strong>Spread the hardest courses</strong> across both semesters where the timetable allows.</li>
+<li><strong>Fix gaps in Grade 11</strong>, before the Grade 12 marks that count. Most Grade 12 struggles start with a Grade 11 skill.</li></ul>"""),
+            ("What parents can do", """<ul><li>Make a short list of programs and look up the required courses for each on <a href="https://www.ouinfo.ca/" target="_blank" rel="noopener">ouinfo.ca</a>.</li>
+<li>Check application dates and steps on the <a href="https://www.ouac.on.ca/" target="_blank" rel="noopener">OUAC website</a>.</li>
+<li>Read each university's own admission page, since it is the official source for its rules.</li>
+<li>Talk with the guidance counsellor before changing courses or adding summer or online credits.</li>
+<li>Book a free assessment if a required math or science course is at risk. We find the gaps and send a written plan within 24 hours.</li></ul>
+<p>See also: <a href="/grade-12-courses-for-university-ontario/">Which Grade 12 courses do I need for university?</a></p>"""),
+        ],
+        "faq": [
+            ("Is ENG4U always part of the top 6?", "Almost every Ontario university program requires ENG4U, so it is usually one of the six courses. Check each program's requirements to be sure."),
+            ("Do Grade 12 College (4C) courses count toward the top 6?", "Universities generally use Grade 12 U and M courses for the admission average. C courses usually do not count, though they may still appear on the transcript. Confirm with each university."),
+            ("What average do I need to get in?", "It depends on the program and changes from year to year. ouinfo.ca lists typical admission ranges for each program, and each university's site has the details. We do not publish cut-offs because they change."),
+            ("Can tutoring help raise my child's average?", "Results vary by learner, but help in a required course often makes the biggest difference, because that mark always counts. We start with a free assessment and a written plan."),
+        ],
+        "related": [("Grade 12 courses", "Guide", "/grade-12-courses-for-university-ontario/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("MDM4U", "Data Management", "/mdm4u-data-management-tutor-ottawa/"), ("Online tutoring", "All of Ontario", "/online-tutoring-ontario/")],
+    },
+    {
+        "slug": "online-tutor-oakville", "kind": "hub", "online": True, "card": "Oakville students, online",
+        "eyebrow": "Online tutoring for Oakville students", "service": "Math and science tutoring", "crumb": ("Areas", "/areas/"), "active": "Areas",
+        "title": "Online Math & Science Tutor for Oakville Students: Grade 9–12, IB & AP | QueensCoaching",
+        "desc": "Live 1-on-1 online Math, Chemistry, Physics and Biology tutoring for Oakville high school students: MHF4U, MCV4U, SCH4U, SPH4U, SBI4U, IB and AP. Online only, by video. Book a free assessment.",
+        "h1": "Online Math &amp; Science tutor for Oakville students",
+        "sub": "Live 1-on-1 Grade 9–12 coaching by video for Oakville families, with a focus on Grade 12 university courses, IB and AP. Sessions are online only.",
+        "answer": "QueensCoaching tutors Oakville high school students online, live and 1-on-1 by video with a shared whiteboard. We teach by Ontario course code, so sessions match what your teen is learning in a Halton school, and we also coach IB and AP Math and Science. We do not offer in-person sessions in Oakville; our in-person coaching is in Ottawa.",
+        "sections": [
+            ("How online tutoring works for Oakville families", """<p>Everything happens online, so there is no commute across town after school:</p>
+<ul><li><strong>Live 1-on-1 video</strong> with one coach and one student, using a shared whiteboard so your teen writes the steps and the coach sees them as they happen.</li>
+<li><strong>A free assessment first</strong>, also online, with a foundations check and a written plan within 24 hours.</li>
+<li><strong>Personalized digital notes</strong> after every unit, and stationery shipped to your home in Oakville.</li>
+<li><strong>A monthly progress note</strong> for parents.</li></ul>
+<p>We are an Ottawa-based tutoring service. We do not have an office or in-person tutors in Oakville or Halton Region.</p>"""),
+            ("Courses Oakville students ask about most", """<p>Many Oakville students are aiming for competitive university programs in engineering, health sciences, business and computer science, so most of our Oakville sessions focus on the Grade 12 U courses those programs require:</p>
+<div class="grid" style="margin-top:8px">
+<article class="card card-feature"><span class="tag">MCV4U</span><h3>Calculus &amp; Vectors</h3><p>Derivatives, optimization, and 3D vectors, lines and planes.</p><a class="card-link" href="/mcv4u-calculus-vectors-tutor-ottawa/">View MCV4U →</a></article>
+<article class="card card-feature"><span class="tag">MHF4U</span><h3>Advanced Functions</h3><p>Logarithms, radians, polynomial and rational functions.</p><a class="card-link" href="/mhf4u-advanced-functions-tutor-ottawa/">View MHF4U →</a></article>
+<article class="card"><span class="tag">SCH4U</span><h3>Grade 12 Chemistry</h3><p>Organic, equilibrium, energy and electrochemistry.</p><a class="card-link" href="/sch4u-chemistry-tutor-ottawa/">View SCH4U →</a></article>
+<article class="card"><span class="tag">SPH4U</span><h3>Grade 12 Physics</h3><p>Dynamics, momentum, fields and light.</p><a class="card-link" href="/sph4u-physics-tutor-ottawa/">View SPH4U →</a></article>
+</div>
+<p>We also coach <a href="/sbi4u-biology-tutor-ottawa/">SBI4U</a>, <a href="/mdm4u-data-management-tutor-ottawa/">MDM4U</a> and every Grade 9–11 Math and Science course. See <a href="/online-tutoring-ontario/">all courses we teach online</a>.</p>"""),
+            ("IB and AP students", """<p>Some Halton secondary schools offer the IB Diploma Programme or AP courses, and Oakville families often ask whether a tutor can handle both the Ontario credit and the IB or AP expectations. We can. Common requests include:</p>
+<ul><li><strong>IB Math</strong> (Analysis and Approaches or Applications and Interpretation, SL and HL), including help planning the internal assessment.</li>
+<li><strong>IB Chemistry, Physics and Biology</strong>, SL and HL.</li>
+<li><strong>AP Calculus AB and BC</strong>, AP Chemistry, AP Physics and AP Biology.</li></ul>
+<p>IB and AP students often find that the extra depth exposes small gaps from earlier grades, such as algebra in calculus or stoichiometry in chemistry. We fix those while covering the course. See <a href="/exam-prep/">exam prep</a> for the exams we prepare for.</p>"""),
+            ("Fitting sessions into a busy Oakville week", """<p>Between sports, music, part-time jobs and the drive to activities, many Oakville teens have little free time on weekdays. Online sessions help because there is no travel:</p>
+<ul><li>Evening sessions that start right after dinner, or weekend sessions</li>
+<li>A steady weekly slot through the semester, with extra sessions before unit tests and the final exam</li>
+<li>Same Eastern time zone as Ottawa, so scheduling is simple</li></ul>"""),
+            ("Halton school boards and the Ontario curriculum", """<p>Oakville's English-language public and Catholic high schools are run by the Halton District School Board (HDSB) and the Halton Catholic District School Board (HCDSB). Both follow the Ontario curriculum, so course codes such as MCV4U or SCH4U mean the same thing in Oakville as anywhere else in the province. Schedules, exam formats and teaching pace can differ by school, so we plan around your teen's own course outline and test dates.</p>
+<p>QueensCoaching is an independent tutoring service and is not affiliated with HDSB, HCDSB or any school.</p>"""),
+            ("What parents can do", """<ul><li>Look at which Grade 12 courses your teen's target programs require, using our guide <a href="/grade-12-courses-for-university-ontario/">Which Grade 12 courses do I need?</a></li>
+<li>Understand how the <a href="/top-6-average-ontario-university/">top 6 average</a> works, since required courses always count.</li>
+<li>If your teen is in IB or AP, ask the school for the assessment calendar early, so internal assessments and tests do not collide.</li>
+<li>Book a free online assessment. We check the foundations and send a written plan within 24 hours.</li></ul>"""),
+        ],
+        "faq": [
+            ("Do you offer in-person tutoring in Oakville?", "No. Tutoring for Oakville students is online only, live and 1-on-1 by video. Our in-person coaching is in Ottawa."),
+            ("Can you help with IB or AP courses?", "Yes. We coach IB Math, Chemistry, Physics and Biology (SL and HL) and AP Calculus, Chemistry, Physics and Biology online, alongside the Ontario courses."),
+            ("When are online sessions available?", "Evenings and weekends are the most popular times. Tell us your teen's schedule when you book the free assessment, and we will find times that fit."),
+            ("How do notes and stationery work online?", "Personalized notes are sent digitally after each unit, and stationery is shipped to your home, so your teen has everything they need."),
+        ],
+        "related": [("Online tutoring", "All of Ontario", "/online-tutoring-ontario/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("Online Math", "Ontario curriculum", "/online-math-tutor-ontario/"), ("Top 6 average", "Guide", "/top-6-average-ontario-university/")],
+    },
+    {
+        "slug": "how-to-choose-a-tutor", "kind": "guide", "card": "Choosing a tutor", "published": "2026-12-01",
+        "title": "How to Choose a Tutor: Questions Ontario Parents Should Ask | QueensCoaching",
+        "desc": "How to choose a high school math or science tutor in Ontario: what your teen needs, the questions to ask any tutor, warning signs, online versus in person, and how to tell after a few weeks whether tutoring is working.",
+        "h1": "How to choose a tutor: questions Ontario parents should ask",
+        "sub": "An honest checklist for families looking for a high school math or science tutor, whoever they end up choosing.",
+        "answer": "Look for a tutor who knows your teen's exact course, starts by finding the specific gaps, gives you a clear plan, and keeps you informed in a way you can check. Ask about their subject knowledge, how sessions are structured and how they measure progress. A good tutor is also honest about what tutoring can and cannot do.",
+        "sections": [
+            ("Start with what your teen needs", """<p>Before contacting anyone, decide which of these fits best. It changes what kind of tutor to look for:</p>
+<ul><li><strong>Catching up:</strong> marks have dropped, or a whole unit did not make sense. Your teen needs someone who can find and rebuild earlier skills, not just explain tonight's homework.</li>
+<li><strong>Keeping up:</strong> things are fine, but the course is demanding, such as <a href="/mcv4u-calculus-vectors-tutor-ottawa/">MCV4U</a> or <a href="/sch4u-chemistry-tutor-ottawa/">SCH4U</a>. A steady weekly routine matters most.</li>
+<li><strong>Exam preparation:</strong> a final exam, EQAO or an AP or IB exam is coming. Your teen needs a plan built backwards from the exam date.</li>
+<li><strong>Getting ahead:</strong> previewing next year's course, often in the summer.</li></ul>"""),
+            ("Questions to ask any tutor", """<ol><li><strong>Which courses do you teach, by course code?</strong> "High school math" is broad. Someone strong in MPM2D may not know MCV4U vectors in depth.</li>
+<li><strong>How do you find out where my teen is struggling?</strong> Look for a starting assessment, not just "bring your homework".</li>
+<li><strong>What happens in a typical session?</strong> Ask how much time is spent explaining versus your teen solving problems themselves.</li>
+<li><strong>How do you handle gaps from earlier grades?</strong> Many Grade 11 and 12 struggles start in Grade 9 or 10.</li>
+<li><strong>Will we get a plan in writing?</strong> A plan makes it clear what will be covered and when.</li>
+<li><strong>How will you keep parents informed?</strong> Ask how often, and in what form.</li>
+<li><strong>What is your background in this subject?</strong> Ask about education and experience with Ontario courses. Private tutors in Ontario do not need a teaching licence, so it is fair to ask.</li>
+<li><strong>Is it 1-on-1, in person or online, and who exactly will teach my teen?</strong></li>
+<li><strong>What are the costs and commitments?</strong> Ask about fees, scheduling, cancellations and whether there is a minimum term.</li>
+<li><strong>What do you expect from my teen between sessions?</strong> Progress usually needs practice in between.</li></ol>"""),
+            ("Warning signs", """<ul><li><strong>Guaranteed marks or results.</strong> No honest tutor can promise a specific mark. Results vary by learner.</li>
+<li><strong>Doing the work for the student.</strong> Finishing homework or assignments for a teen does not help on tests and can raise academic integrity problems.</li>
+<li><strong>No plan.</strong> If sessions are only about tonight's homework, earlier gaps may never get fixed.</li>
+<li><strong>Vague answers</strong> about the course content, qualifications or costs.</li>
+<li><strong>Pressure to decide on the spot</strong> without time to think.</li></ul>"""),
+            ("Online or in person?", """<p>Both can work well. In-person sessions suit students who focus better with someone beside them. Online sessions remove travel time and widen your choice to tutors who know your teen's exact course well, wherever they live. For online tutoring, ask whether sessions are live, whether there is a shared whiteboard so the tutor can see your teen's working, and how notes are shared. Our page <a href="/online-tutoring-ontario/">Online tutoring in Ontario</a> explains how we run online sessions.</p>"""),
+            ("How to tell if tutoring is working", """<p>Give it four to six weeks before judging. Then look for:</p>
+<ul><li>Your teen can explain how they solved a problem, not just the answer</li>
+<li>Homework takes less time, with less frustration</li>
+<li>Fewer repeated mistakes of the same kind on quizzes and tests</li>
+<li>More confidence about starting questions alone</li></ul>
+<p>Marks often follow a little later than these signs, because the next test may cover a unit taught before the gap was fixed.</p>"""),
+            ("How QueensCoaching answers these questions", """<p>For transparency, here are our answers. We teach Grade 9–12 Math and Science by Ontario course code, 1-on-1, in person in Ottawa or live online. Every student starts with a free assessment and foundations check, and parents get a written plan within 24 hours. Personalized notes and stationery are included, and parents get a monthly progress note. Founder and lead coach <a href="/about-harleen-kaur/">Harleen Kaur</a> holds a B.Sc. and M.Sc. We share pricing after the assessment, and there is no obligation.</p>"""),
+            ("What parents can do", """<ul><li>Write down what your teen needs (catch up, keep up, exam prep or get ahead) before you start calling.</li>
+<li>Ask every tutor the same questions above, and compare the answers.</li>
+<li>Include your teen. A student who feels comfortable with the tutor asks more questions.</li>
+<li>Agree on a check-in date after four to six weeks to review progress together.</li></ul>"""),
+        ],
+        "faq": [
+            ("How many tutoring sessions a week does a high school student need?", "It depends on the goal. Many students start with one or two sessions a week, then add more before exams. A good tutor recommends a plan after assessing your teen, not before."),
+            ("Does a tutor need to be a certified teacher in Ontario?", "No. Private tutors in Ontario do not need a teaching licence. Ask about their subject background, experience with Ontario courses and how they teach."),
+            ("When is the best time to start tutoring?", "Before marks drop is easiest: at the start of a semester or the summer before a demanding course. Starting mid-course still helps, especially before the final exam."),
+            ("What if my teen does not click with the tutor?", "Talk to the tutor first; small changes in pace or style often help. If it still is not working after a few weeks, it is fine to try someone else."),
+        ],
+        "related": [("How it works", "Our approach", "/how-it-works/"), ("Online tutoring", "All of Ontario", "/online-tutoring-ontario/"), ("About", "Harleen Kaur", "/about-harleen-kaur/"), ("January exams", "Guide", "/how-to-prepare-for-january-exams/"), ("Courses", "All courses", "/courses/")],
+    },
+    {
+        "slug": "online-physics-tutor-ontario", "kind": "hub", "online": True, "card": "Online Physics tutoring",
+        "eyebrow": "Live 1-on-1 online Physics tutoring", "service": "Physics tutoring",
+        "title": "Online Physics Tutor (Ontario Curriculum): SPH3U, SPH4U, SPH4C | QueensCoaching",
+        "desc": "Live 1-on-1 online Physics tutoring for the Ontario curriculum: SPH3U, SPH4U and SPH4C, plus AP and IB Physics. We rebuild the math behind every formula. Online and summer school students welcome. Book a free assessment.",
+        "h1": "Online Physics tutor for the Ontario curriculum",
+        "sub": "Live 1-on-1 SPH3U, SPH4U and SPH4C coaching by video, for students anywhere in Ontario, including students taking Physics through an online or summer school.",
+        "answer": "QueensCoaching offers live 1-on-1 online Physics tutoring that follows the Ontario curriculum for SPH3U, SPH4U and SPH4C, plus AP and IB Physics. Students draw diagrams and solve problems on a shared whiteboard, and we rebuild the algebra, trigonometry and vectors behind each formula. Every student starts with a free assessment.",
+        "sections": [
+            ("How online physics sessions work", """<ul><li><strong>Diagrams first.</strong> On the shared whiteboard, your teen sketches each situation: a free-body diagram, a vector triangle or a ray diagram. The coach sees it live and corrects the setup before any math starts.</li>
+<li><strong>One problem-solving routine</strong> used every time, so tests feel familiar.</li>
+<li><strong>Math rebuilt as needed.</strong> If a question fails because of trig or rearranging a formula, we stop and fix that skill.</li>
+<li><strong>Digital notes</strong> with worked examples, stationery shipped within Canada, and practice tests before every unit test and the final exam.</li></ul>"""),
+            ("The routine we teach, with an example", """<p>Here is an SPH3U kinematics question: a car speeds up uniformly from 12 m/s to 30 m/s in 6.0 s. Find its acceleration and the distance it travels.</p>
+<ol><li><strong>Draw it.</strong> A car moving right, with arrows showing the starting and final velocity.</li>
+<li><strong>List what you know.</strong> v<sub>1</sub> = 12 m/s, v<sub>2</sub> = 30 m/s, Δt = 6.0 s. Unknowns: a and Δd.</li>
+<li><strong>Choose the equations.</strong> a = (v<sub>2</sub> − v<sub>1</sub>) ÷ Δt, and Δd = ½(v<sub>1</sub> + v<sub>2</sub>)Δt.</li>
+<li><strong>Solve.</strong> a = (30 − 12) ÷ 6.0 = 3.0 m/s². Δd = ½(12 + 30)(6.0) = 126 m.</li>
+<li><strong>Check.</strong> Units are right, and the answer is reasonable: at an average speed of 21 m/s for 6.0 s, the car covers 21 × 6.0 = 126 m. ✓</li></ol>
+<p>Most lost physics marks come from skipping steps 1 and 2. The same routine scales up to SPH4U dynamics, momentum and fields.</p>"""),
+            ("Physics courses we coach online", """<div class="grid" style="margin-top:8px">
+<article class="card card-feature"><span class="tag">SPH3U</span><h3>Grade 11 Physics</h3><p>Kinematics, forces, energy, waves and sound, electricity and magnetism.</p><a class="card-link" href="/sph3u-physics-tutor-ottawa/">View SPH3U →</a></article>
+<article class="card card-feature"><span class="tag">SPH4U</span><h3>Grade 12 Physics</h3><p>Dynamics, energy and momentum, fields, the wave nature of light, modern physics.</p><a class="card-link" href="/sph4u-physics-tutor-ottawa/">View SPH4U →</a></article>
+<article class="card"><span class="tag">AP &amp; IB</span><h3>AP and IB Physics</h3><p>AP Physics 1, 2 and C, and IB Physics SL and HL, alongside the Ontario courses.</p><a class="card-link" href="/exam-prep/">Exam prep →</a></article>
+</div>
+<p>We also coach SPH4C (Grade 12 College Physics). Read <a href="/is-sph4u-hard/">Is SPH4U hard?</a> for what to expect in Grade 12.</p>"""),
+            ("Taking Physics online or in summer school?", """<p>Some students take SPH4U through an online or summer school to fit MCV4U, SCH4U and SBI4U into Grade 12. Physics is hard to learn from reading alone, because so much of it is about setting up problems. We tutor alongside these courses, following the same Ontario curriculum. QueensCoaching does not grant credits; the credit always comes from the student's school.</p>"""),
+            ("Physics needs math", """<p>SPH4U uses algebra, trigonometry and vectors in almost every question, and many students take it alongside MHF4U or MCV4U. If math is the bigger obstacle, our <a href="/online-math-tutor-ontario/">online Math tutoring</a> covers those courses too. Live in Ottawa? See <a href="/physics-tutor-ottawa/">Physics tutor in Ottawa</a> for in-person coaching, or <a href="/online-tutoring-ontario/">Online tutoring in Ontario</a> for every subject we teach online.</p>"""),
+            ("What parents can do", """<ul><li>Ask your teen to talk through one homework problem. If they cannot draw the situation, the gap is the physics idea; if they set it up but get the wrong number, it is the math.</li>
+<li>Check whether target programs require SPH4U. Many engineering and physical science programs do.</li>
+<li>Get help before the Forces unit in SPH3U or the Dynamics unit in SPH4U, where vectors first matter.</li>
+<li>Book a free assessment for a written plan within 24 hours.</li></ul>"""),
+        ],
+        "faq": [
+            ("Can you teach physics diagrams online?", "Yes. Students draw free-body diagrams, vectors and ray diagrams on a shared whiteboard during the live session, and the coach corrects them in real time."),
+            ("Can you help with an online or summer school SPH4U course?", "Yes. We follow the Ontario curriculum for SPH4U wherever it is taken. We do not grant credits; the credit comes from the student's school."),
+            ("Do you coach AP or IB Physics?", "Yes. We coach AP Physics 1, 2 and C and IB Physics SL and HL online."),
+            ("How much does online Physics tutoring cost?", "Every student's needs are different, so we share pricing after the free assessment, along with a written plan."),
+        ],
+        "related": [("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/"), ("SPH3U", "Grade 11 Physics", "/sph3u-physics-tutor-ottawa/"), ("Is SPH4U hard?", "Guide", "/is-sph4u-hard/"), ("Online Math", "Ontario curriculum", "/online-math-tutor-ontario/"), ("Physics", "Tutor in Ottawa", "/physics-tutor-ottawa/")],
+    },
+    {
+        "slug": "is-sph4u-hard", "kind": "guide", "card": "Grade 12 Physics", "published": "2026-12-01",
+        "title": "Is SPH4U Hard? Grade 12 Physics Explained for Parents & Students | QueensCoaching",
+        "desc": "Is SPH4U (Grade 12 Physics) hard? What makes it a step up from SPH3U, the hardest units, the math it uses, warning signs, and how to do well. A plain-English guide for Ontario families.",
+        "h1": "Is SPH4U hard? Grade 12 Physics explained",
+        "sub": "A plain-English guide for Ontario parents and students: what changes from Grade 11 Physics, where students get stuck, and how to do well.",
+        "answer": "SPH4U is one of the more demanding Grade 12 courses, because it combines abstract ideas, such as fields and relativity, with heavy use of algebra, trigonometry and vectors. Most students find Dynamics and the fields unit the hardest. Students with solid SPH3U and Grade 11 math skills who practise problem solving step by step usually do well.",
+        "sections": [
+            ("What is SPH4U?", """<p>SPH4U is the Ontario Grade 12 Physics course, University Preparation. Its prerequisite is Grade 11 Physics (SPH3U). Alongside scientific investigation skills, it has five content strands:</p>
+<ul><li><strong>Dynamics</strong>: motion in two dimensions, forces, friction, and uniform circular motion</li>
+<li><strong>Energy and Momentum</strong>: work, energy, impulse, momentum and collisions</li>
+<li><strong>Gravitational, Electric and Magnetic Fields</strong>: field theory, orbits, Coulomb's law and charges in fields</li>
+<li><strong>The Wave Nature of Light</strong>: interference, diffraction and polarization</li>
+<li><strong>Revolutions in Modern Physics</strong>: quantum mechanics and special relativity</li></ul>
+<p>See the full <a href="/sph4u-physics-tutor-ottawa/">SPH4U course page</a> for how we coach each unit.</p>"""),
+            ("Why do students find SPH4U hard?", """<ul><li><strong>Two dimensions instead of one.</strong> SPH3U motion is mostly in a straight line. SPH4U splits forces and velocities into components, so every problem needs vectors and trig.</li>
+<li><strong>Several ideas in one question.</strong> A collision problem can need momentum, energy and kinematics together.</li>
+<li><strong>Abstract topics.</strong> Fields, wave interference and relativity cannot be seen directly, so students have to reason with models.</li>
+<li><strong>Heavy math.</strong> Rearranging formulas, scientific notation, square roots and trig appear in almost every question.</li>
+<li><strong>Timing.</strong> SPH4U is often taken in the same year as MCV4U and SCH4U, when marks count for university.</li></ul>"""),
+            ("SPH3U vs SPH4U: what changes", """<div class="table-wrap"><table class="compare"><thead><tr><th></th><th>SPH3U · Grade 11</th><th>SPH4U · Grade 12</th></tr></thead><tbody>
+<tr><td><strong>Motion</strong></td><td>Mostly one dimension</td><td>Two dimensions, projectiles, circular motion</td></tr>
+<tr><td><strong>Forces</strong></td><td>Newton's laws, simple free-body diagrams</td><td>Inclines, friction, connected objects, frames of reference</td></tr>
+<tr><td><strong>Energy</strong></td><td>Work, energy, power</td><td>Adds momentum, impulse and collisions</td></tr>
+<tr><td><strong>Electricity and magnetism</strong></td><td>Circuits and electromagnetism</td><td>Electric, magnetic and gravitational fields</td></tr>
+<tr><td><strong>Waves</strong></td><td>Sound and mechanical waves</td><td>The wave nature of light</td></tr>
+<tr><td><strong>Math</strong></td><td>Algebra, basic trig</td><td>Vectors, components, trig, scientific notation throughout</td></tr>
+</tbody></table></div>"""),
+            ("Which SPH4U units are hardest?", """<div class="table-wrap"><table class="compare"><thead><tr><th>Unit</th><th>What students find tricky</th><th>The basics behind it</th></tr></thead><tbody>
+<tr><td>Dynamics</td><td>Forces on inclines, connected masses, circular motion</td><td>Free-body diagrams, vector components, SOH CAH TOA</td></tr>
+<tr><td>Energy and momentum</td><td>Choosing between energy and momentum, 2D collisions</td><td>Rearranging formulas, solving systems</td></tr>
+<tr><td>Fields</td><td>Picturing fields, inverse-square relationships, charges moving in fields</td><td>Exponents, scientific notation, vectors</td></tr>
+<tr><td>Wave nature of light</td><td>Interference patterns, double-slit and diffraction calculations</td><td>Trig, small measurements and unit conversions</td></tr>
+<tr><td>Modern physics</td><td>Time dilation, photons and the photoelectric effect</td><td>Square roots, exponents, very large and small numbers</td></tr>
+</tbody></table></div>
+<p>Dynamics comes first in many schools and sets the tone. A strong start there makes the rest of the course much easier.</p>"""),
+            ("A typical SPH4U Dynamics question", """<p>Here is the kind of question where marks are often lost. A student pulls a 2.0 kg box across a level floor with a force of 15 N at 30° above the horizontal. The coefficient of kinetic friction is 0.30. Find the box's acceleration (use g = 9.8 N/kg).</p>
+<ol><li><strong>Draw the free-body diagram:</strong> gravity down, the normal force up, friction backwards, and the 15 N pull at 30°.</li>
+<li><strong>Split the pull into components:</strong> F<sub>x</sub> = 15 cos 30° ≈ 12.99 N forward, and F<sub>y</sub> = 15 sin 30° = 7.5 N upward.</li>
+<li><strong>Find the normal force:</strong> the floor only has to support what the pull does not, so F<sub>N</sub> = mg − F<sub>y</sub> = (2.0)(9.8) − 7.5 = 12.1 N.</li>
+<li><strong>Find friction:</strong> F<sub>f</sub> = μF<sub>N</sub> = 0.30 × 12.1 ≈ 3.63 N.</li>
+<li><strong>Apply Newton's second law:</strong> F<sub>net</sub> = 12.99 − 3.63 = 9.36 N, so a = 9.36 ÷ 2.0 ≈ 4.7 m/s² forward.</li></ol>
+<p>The most common mistake is step 3: using F<sub>N</sub> = mg = 19.6 N, which gives friction of 5.88 N and an acceleration of about 3.6 m/s². The physics idea is simple; the marks depend on vector components and a careful diagram.</p>"""),
+            ("Signs your teen needs help in SPH4U", """<ul><li>They understand the lesson but cannot start a new problem</li>
+<li>Free-body diagrams are rushed or skipped</li>
+<li>Answers come out with the wrong units or impossible values</li>
+<li>Marks drop in Dynamics, often the first unit</li>
+<li>Physics homework is taking longer than math and chemistry combined</li></ul>
+<p>Most of these point to a specific math skill or a Grade 11 physics idea, not to the whole course.</p>"""),
+            ("How to do well in SPH4U", """<ul><li><strong>Use the same routine every time:</strong> draw it, list knowns and unknowns, choose the equation, solve, check the units.</li>
+<li><strong>Refresh vectors and trig</strong> before Dynamics starts.</li>
+<li><strong>Explain concepts in words.</strong> Tests include "explain why" questions on fields and light, not just calculations.</li>
+<li><strong>Keep a one-page equation sheet</strong> with what each symbol means and its units.</li>
+<li><strong>Do practice tests under time</strong> before each unit test and the final exam.</li></ul>
+<p>Our guide <a href="/how-to-prepare-for-january-exams/">How to prepare for January exams</a> has a four-week review plan.</p>"""),
+            ("What parents can do", """<ul><li>Check whether target programs need SPH4U. Many Ontario engineering and physical science programs do. See <a href="/grade-12-courses-for-university-ontario/">Which Grade 12 courses do I need?</a></li>
+<li>Ask your teen to explain one problem to you. If they cannot draw the situation, the gap is the physics; if the setup is right but the answer is wrong, it is the math.</li>
+<li>If SPH4U, MCV4U and SCH4U are in the same semester, plan support from the first week.</li>
+<li>Book a free assessment. We check the SPH3U and math skills SPH4U depends on and send a written plan within 24 hours.</li></ul>"""),
+        ],
+        "faq": [
+            ("Is SPH4U harder than SPH3U?", "Most students find it harder, because motion moves into two dimensions and the topics become more abstract. Students with strong SPH3U and trig skills find the jump smaller."),
+            ("What is the hardest unit in SPH4U?", "Many students find Dynamics hardest because of vectors and free-body diagrams, while others struggle most with fields. Both depend on math skills that can be strengthened."),
+            ("Do I need calculus for SPH4U?", "No. SPH4U does not require MCV4U, but it uses algebra, trigonometry and vectors throughout. Taking MHF4U or MCV4U at the same time can help."),
+            ("Can you help with SPH4U taken online or in summer school?", "Yes. We follow the same Ontario curriculum whether SPH4U is taken in day school, summer school or online. The credit comes from the student's school."),
+        ],
+        "related": [("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/"), ("SPH3U", "Grade 11 Physics", "/sph3u-physics-tutor-ottawa/"), ("Online Physics", "Ontario curriculum", "/online-physics-tutor-ontario/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Physics", "Tutor in Ottawa", "/physics-tutor-ottawa/")],
     },
 ]
+
+
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def month_year(iso):
+    y, m, _ = iso.split("-")
+    return f"{MONTHS[int(m) - 1]} {y}"
+
+
+def online_courses_html():
+    """Every course page, grouped by subject (used on /online-tutoring-ontario/)."""
+    groups = [("Math", "M"), ("Chemistry", "SCH"), ("Biology", "SBI"), ("Physics", "SPH"), ("Grade 9–10 Science", "SNC")]
+    out = ""
+    for name, prefix in groups:
+        items = sorted([c for c in COURSES if c["code"].startswith(prefix)], key=lambda c: (c["code"][3], c["code"]))
+        if items:
+            out += f'<p style="margin:18px 0 8px;font-weight:700">{e(name)}</p><div class="pills">' + "".join(
+                f'<a class="pill" href="/{c["slug"]}/"><strong>{e(c["code"])}</strong> {e(c["short"])}</a>' for c in items) + '</div>'
+    return out
+
+
+def online_hubs_html():
+    """Every online subject hub and online city page (flag "online": True)."""
+    return '<div class="grid" style="margin-top:8px">' + "".join(
+        f'<article class="card"><span class="tag">{e(g["card"])}</span><h3>{g["h1"]}</h3><p>{e(g["answer"].split(". ")[0])}.</p>'
+        f'<a class="card-link" href="/{g["slug"]}/">Read more →</a></article>' for g in GUIDES if g.get("online")) + '</div>'
+
+
+PLACEHOLDERS = {"{{ONLINE_COURSES}}": online_courses_html, "{{ONLINE_HUBS}}": online_hubs_html}
 
 
 def guide_page(g):
     path = f"/{g['slug']}/"
     is_guide = g["kind"] == "guide"
-    crumb_mid = ("Parent Guides", "/guides/") if is_guide else ("Courses", "/courses/")
+    crumb_mid = ("Parent Guides", "/guides/") if is_guide else tuple(g.get("crumb", ("Courses", "/courses/")))
     secs = ""
     for i, (h, html) in enumerate(g["sections"]):
+        for token, fn in PLACEHOLDERS.items():
+            if token in html:
+                html = html.replace(token, fn())
         secs += f"<h2>{e(h)}</h2>\n{html}\n"
         if i == 1:
             secs += INLINE_CTA + "\n"
     faqs = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
     related = "".join(f'<a class="pill" href="{h}"><strong>{e(a)}</strong> {e(b)}</a>' for a, b, h in g["related"])
     pub = g.get("published", PUBLISHED)
-    byline = '<p class="byline">QueensCoaching parent guide · Updated November 2026</p>' if is_guide else ""
+    byline = f'<p class="byline">QueensCoaching parent guide · Updated {month_year(pub)}</p>' if is_guide else ""
     body = f'''<section class="brand">
   {breadcrumb([("Home", "/"), crumb_mid, (g["h1"].replace("&amp;", "&"), None)])}
   <div class="wrap page-hero">
@@ -502,27 +977,30 @@ def guide_page(g):
                    "serviceType": g.get("service", "Chemistry tutoring"), "url": SITE + path,
                    "provider": {"@type": ["EducationalOrganization", "LocalBusiness"], "@id": f"{SITE}/#business", "name": "QueensCoaching", "telephone": "+1-613-297-6844"},
                    "areaServed": [{"@type": "City", "name": "Ottawa"}, {"@type": "State", "name": "Ontario"}] if g["slug"].endswith("-ottawa") else [{"@type": "Country", "name": "Canada"}]}
-    return shell(g["title"], g["desc"], path, body, ld(main_ld, faq_ld, crumbs), active="Guides" if is_guide else "Courses")
+    return shell(g["title"], g["desc"], path, body, ld(main_ld, faq_ld, crumbs), active="Guides" if is_guide else g.get("active", "Courses"))
 
 
 def guides_index():
-    cards = "".join(
-        f'<article class="card{"" if g["kind"] == "guide" else " card-feature"}"><span class="tag">{e(g["card"])}</span>'
-        f'<h3>{g["h1"]}</h3><p>{e(g["answer"].split(". ")[0])}.</p><a class="card-link" href="/{g["slug"]}/">Read more →</a></article>'
-        for g in GUIDES)
+    def card(g):
+        return (f'<article class="card{"" if g["kind"] == "guide" else " card-feature"}"><span class="tag">{e(g["card"])}</span>'
+                f'<h3>{g["h1"]}</h3><p>{e(g["answer"].split(". ")[0])}.</p><a class="card-link" href="/{g["slug"]}/">Read more →</a></article>')
+    guides = sorted([g for g in GUIDES if g["kind"] == "guide"], key=lambda g: g.get("published", PUBLISHED), reverse=True)
+    hubs = [g for g in GUIDES if g["kind"] == "hub"]
+    cards = ("".join(card(g) for g in guides) + '</div><h2 class="h2" style="margin:56px 0 20px">Subject and online tutoring pages</h2><div class="grid">'
+             + "".join(card(g) for g in hubs))
     body = f'''<section class="brand">
   {breadcrumb([("Home", "/"), ("Parent Guides", None)])}
   <div class="wrap page-hero">
     <p class="eyebrow">Parent guides</p>
     <h1>Guides to Ontario Grade 9–12 Math &amp; Science</h1>
-    <p class="hero-sub">Plain-English answers to the questions Ottawa families ask most: which courses are hard, what changes from Grade 11 to 12, and how to help at home.</p>
+    <p class="hero-sub">Plain-English answers to the questions Ontario families ask most: which courses are hard, how university admission averages work, how to prepare for exams, and how to help at home.</p>
   </div>
 </section>
 <section class="section"><div class="wrap"><div class="grid">{cards}</div></div></section>
 {cta_band()}'''
     items = [{"@type": "ListItem", "position": i, "url": f'{SITE}/{g["slug"]}/', "name": g["h1"].replace("&amp;", "&")} for i, g in enumerate(GUIDES, 1)]
     return shell("Parent Guides: Ontario Grade 9–12 Math & Science | QueensCoaching",
-                 "Plain-English guides for Ontario families: Is SCH3U hard? Is MHF4U hard? Is MCV4U hard? Exponent laws, Grade 12 courses for university, and more, from QueensCoaching in Ottawa.",
+                 "Plain-English guides for Ontario families: Is SCH3U hard? Is SPH4U hard? How the top 6 average works, how to prepare for January exams, how to choose a tutor, and more, from QueensCoaching.",
                  "/guides/", body, ld({"@context": "https://schema.org", "@type": "ItemList", "itemListElement": items},
                                       crumbs_ld([("Home", "/"), ("Parent Guides", "/guides/")])), active="Guides")
 

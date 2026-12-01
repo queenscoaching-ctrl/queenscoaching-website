@@ -9,6 +9,7 @@ import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from make_course_pages import SITE, FORM, COURSES, e, shell, ld, crumbs_ld, breadcrumb, cta_band  # noqa: E402
 from make_local_pages import AREAS  # noqa: E402
+from make_guides import GUIDES  # noqa: E402
 
 WA = "https://wa.me/16132976844"
 
@@ -29,7 +30,7 @@ BUSINESS_LD = {
     "hasMap": "https://g.page/r/CS7iYiJB7OacEBM",
     "address": {"@type": "PostalAddress", "addressLocality": "Ottawa", "addressRegion": "ON", "addressCountry": "CA"},
     "areaServed": [{"@type": "City", "name": "Ottawa"}, "Orléans", "Kanata", "Barrhaven", "Nepean", "Stittsville", "Findlay Creek", "Riverside South"],
-    "knowsAbout": ["SCH3U", "SCH4U", "SBI3U", "SBI4U", "MTH1W", "MPM2D", "MFM2P", "SNC1W", "SNC2D", "MCR3U", "MHF4U", "MCV4U", "SPH3U", "SPH4U", "EQAO Grade 9 Math", "SAT", "AP", "IB", "GCSE"],
+    "knowsAbout": ["SCH3U", "SCH4U", "SBI3U", "SBI4U", "MTH1W", "MPM2D", "MFM2P", "SNC1W", "SNC2D", "MCR3U", "MHF4U", "MCV4U", "MDM4U", "SPH3U", "SPH4U", "EQAO Grade 9 Math", "SAT", "AP", "IB", "GCSE"],
 }
 
 FAQ = [
@@ -187,7 +188,7 @@ def home():
   <h2 class="h2">Start where your teen is</h2>
   <div class="grid" style="margin-top:28px">
     <article class="card"><span class="tag">Exam Prep</span><h3>January &amp; June exams</h3><p>A unit-by-unit plan so your teen walks in ready, not cramming.</p><a class="card-link" href="/exam-prep/">Exam Prep →</a></article>
-    <article class="card"><span class="tag">Areas</span><h3>In person near you</h3><p>Kanata, Barrhaven, Orléans, Nepean, Stittsville, or live online anywhere.</p><a class="card-link" href="/areas/">Find your area →</a></article>
+    <article class="card"><span class="tag">Areas</span><h3>Online across Ontario</h3><p>Live 1-on-1 online anywhere in Ontario, or in person across Ottawa.</p><a class="card-link" href="/areas/">Find your area →</a></article>
     <article class="card"><span class="tag">Parent Guides</span><h3>Is SCH3U hard?</h3><p>Plain-English guides to Ontario Grade 9–12 Math and Science courses.</p><a class="card-link" href="/guides/">Read the guides →</a></article>
   </div>
 </div></section>
@@ -200,8 +201,8 @@ def home():
 
 # ---------------- Courses ----------------
 GROUPS = [
-    ("math", "Math", "Grade 9–12", ["MTH1W", "MPM2D", "MCR3U", "MHF4U", "MCV4U"],
-     [("MFM2P", "Grade 10 Math (applied)"), ("MBF3C", "Grade 11 College Math"), ("MDM4U", "Data Management"), ("MAP4C", "College Tech Math")]),
+    ("math", "Math", "Grade 9–12", ["MTH1W", "MPM2D", "MFM2P", "MCR3U", "MHF4U", "MCV4U", "MDM4U"],
+     [("MBF3C", "Grade 11 College Math"), ("MCF3M", "Functions & Applications"), ("MAP4C", "College Tech Math")]),
     ("chemistry", "Chemistry", "Signature program", ["SCH3U", "SCH4U", "SCH4C"], []),
     ("biology", "Biology", "Grade 11–12", ["SBI3U", "SBI4U"], [("SBI3C", "Grade 11 College Biology")]),
     ("physics", "Physics", "Grade 11–12", ["SPH3U", "SPH4U"], [("SPH4C", "Grade 12 College Physics")]),
@@ -268,7 +269,7 @@ def exam_prep():
     <p class="eyebrow">Ontario final exams</p>
     <h2 class="h2">January &amp; June exams, unit by unit</h2>
     <p style="margin:0 0 12px;font-size:18px;color:var(--ink-soft)">Final exams cover a whole semester. Cramming rarely works, because weak early units make later ones harder. We start with a free assessment to find the weak units, then build a plan that reviews them in order.</p>
-    <p style="margin:0;font-size:18px;color:var(--ink-soft)">Exam dates are set by each school, so we plan backwards from your child's own exam schedule.</p>
+    <p style="margin:0;font-size:18px;color:var(--ink-soft)">Exam dates are set by each school, so we plan backwards from your child's own exam schedule. Read our step-by-step guide: <a href="/how-to-prepare-for-january-exams/">How to prepare for January exams</a>.</p>
   </div>
   <ul class="check-list">
     <li><strong>Free assessment</strong> to find weak units</li>
@@ -343,7 +344,7 @@ def how_it_works():
     <h2 class="h2">Sessions that fit your family</h2>
     <p style="margin:0;font-size:18px;color:var(--ink-soft)">In person across Ottawa, or live online anywhere. Online sessions use 1-on-1 video with a shared whiteboard. Notes are sent digitally, and stationery can be shipped within Canada.</p>
   </div>
-  <div class="pills"><a class="pill" href="/areas/">Areas we serve</a><a class="pill" href="/online-chemistry-tutor-ontario/">Online tutoring</a><a class="pill" href="/about-harleen-kaur/">Meet Harleen</a></div>
+  <div class="pills"><a class="pill" href="/areas/">Areas we serve</a><a class="pill" href="/online-tutoring-ontario/">Online tutoring</a><a class="pill" href="/about-harleen-kaur/">Meet Harleen</a></div>
 </div></section>
 
 {cta_band()}'''
@@ -358,23 +359,33 @@ def areas():
         f'<article class="card"><span class="tag">Ottawa</span><h3>{e(a["name"])}</h3><p>1-on-1 Grade 9–12 Math and Science tutoring in {e(a["name"])}, in person or online.</p>'
         f'<a class="card-link" href="/{a["slug"]}/">Tutoring in {e(a["name"])} →</a></article>' for a in AREAS)
     cards += ('<article class="card card-feature"><span class="tag tag-gold">Anywhere</span><h3>Online</h3><p>Live 1-on-1 video lessons with a shared whiteboard, in your time zone.</p>'
-              '<a class="card-link" href="/online-chemistry-tutor-ontario/">Online tutoring →</a></article>')
+              '<a class="card-link" href="/online-tutoring-ontario/">Online tutoring →</a></article>')
+    online = "".join(
+        f'<article class="card"><span class="tag">{e(g["card"])}</span><h3>{g["h1"]}</h3><p>{e(g["answer"].split(". ")[0])}.</p>'
+        f'<a class="card-link" href="/{g["slug"]}/">Read more →</a></article>' for g in GUIDES if g.get("online"))
     body = page_hero([("Home", "/"), ("Areas", None)], "Areas we serve", "In person across Ottawa, online anywhere",
                      "1-on-1 Grade 9–12 Math and Science coaching in neighbourhoods across Ottawa, plus live online sessions for students across Canada and abroad.") + f'''
 <section class="section"><div class="wrap">
   <div class="grid">{cards}</div>
-  <div class="pill-box" style="margin-top:28px"><h3>Also serving</h3><div class="pills"><span class="pill">Findlay Creek</span><span class="pill">Riverside South</span><span class="pill">Downtown Ottawa</span></div></div>
+  <div class="pill-box" style="margin-top:28px"><h3>Also serving</h3><div class="pills"><span class="pill">Riverside South</span><span class="pill">Downtown Ottawa</span></div></div>
 </div></section>
 
-<section class="section alt"><div class="wrap">
+<section id="online" class="section alt"><div class="wrap">
+  <p class="eyebrow">Online across Ontario</p>
+  <h2 class="h2">Live 1-on-1 online, anywhere in Ontario</h2>
+  <p class="lead">Online sessions use live video and a shared whiteboard, taught by Ontario course code. These pages cover each subject, and the questions families in particular cities ask us. In-person coaching is in Ottawa only.</p>
+  <div class="grid" style="margin-top:20px">{online}</div>
+</div></section>
+
+<section class="section"><div class="wrap">
   <p class="eyebrow">Online worldwide</p>
   <h2 class="h2">Live 1-on-1, in your time zone</h2>
   <div class="pills" style="margin-top:20px"><span class="pill">Across Canada</span><span class="pill">United States</span><span class="pill">United Kingdom</span><span class="pill">India</span><span class="pill">UAE</span><span class="pill">Australia</span></div>
 </div></section>
 
 {cta_band()}'''
-    return shell("Tutoring Areas in Ottawa: Kanata, Barrhaven, Orléans, Nepean, Stittsville & Online | QueensCoaching",
-                 "1-on-1 Grade 9–12 Math and Science tutoring across Ottawa (Kanata, Barrhaven, Orléans, Nepean, Stittsville) and online anywhere. Book a free assessment.",
+    return shell("Tutoring Areas: Ottawa In Person & Online Across Ontario | QueensCoaching",
+                 "1-on-1 Grade 9–12 Math and Science tutoring in person across Ottawa (Kanata, Barrhaven, Orléans, Nepean, Stittsville, Findlay Creek) and live online anywhere in Ontario. Book a free assessment.",
                  "/areas/", body, ld(crumbs_ld([("Home", "/"), ("Areas", "/areas/")])), active="Areas")
 
 
