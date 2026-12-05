@@ -18,7 +18,7 @@ INLINE_CTA = ('<div class="inline-cta"><p>Not sure where the gaps are? A free as
 
 GUIDES = [
     {
-        "slug": "is-sch3u-hard", "kind": "guide", "card": "Grade 11 Chemistry",
+        "slug": "is-sch3u-hard", "kind": "guide", "card": "Grade 11 Chemistry", "updated": "2026-12-04",
         "title": "Is SCH3U Hard? Grade 11 Chemistry Explained for Parents & Students | QueensCoaching",
         "desc": "Is SCH3U (Grade 11 Chemistry) hard? What makes it a step up, which units students find hardest, the warning signs, and how to do well. A plain-English guide for Ontario families.",
         "h1": "Is SCH3U hard? Grade 11 Chemistry explained",
@@ -55,7 +55,8 @@ GUIDES = [
 <li><strong>Learn one method for the mole</strong>, such as dimensional analysis, and use it every time.</li>
 <li><strong>Write units on every number.</strong> Units catch most mistakes before the teacher does.</li>
 <li><strong>Balance equations until it is automatic.</strong> Stoichiometry depends on it.</li>
-<li><strong>Do practice tests</strong> before every unit test, under time, then review every mistake.</li></ul>"""),
+<li><strong>Do practice tests</strong> before every unit test, under time, then review every mistake.</li></ul>
+<p>Want a coach for this? See our <a href="/chemistry-tutor-ottawa/">private and online Chemistry tutoring in Ottawa</a>.</p>"""),
             ("What parents can do", """<p>You do not need to remember chemistry to help:</p>
 <ul><li>Ask your teen to teach you one step. Explaining it shows what they really understand.</li>
 <li>Look at the course outline together and mark when the mole unit starts.</li>
@@ -69,7 +70,7 @@ GUIDES = [
             ("Can you help with SCH3U taken online or in summer school?", "Yes. We follow the same Ontario curriculum whether SCH3U is taken in day school, summer school or online."),
             ("When should we start SCH3U tutoring?", "At the start of the course, or at the latest before the mole unit. Students who join mid-course can still catch up before the final exam."),
         ],
-        "related": [("SCH3U", "Grade 11 Chemistry", "/sch3u-chemistry-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SCH3U vs SCH4U", "Guide", "/sch3u-vs-sch4u/"), ("Chemistry", "Tutor in Ottawa", "/chemistry-tutor-ottawa/")],
+        "related": [("Chemistry", "Tutor in Ottawa", "/chemistry-tutor-ottawa/"), ("SCH3U", "Grade 11 Chemistry", "/sch3u-chemistry-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SCH3U vs SCH4U", "Guide", "/sch3u-vs-sch4u/"), ("January exams", "Guide", "/how-to-prepare-for-january-exams/")],
     },
     {
         "slug": "sch3u-vs-sch4u", "kind": "guide", "card": "Grade 11 vs Grade 12 Chemistry",
@@ -154,16 +155,14 @@ GUIDES = [
         "related": [("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCR3U", "Grade 11 Functions", "/mcr3u-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Online & summer MHF4U", "Guide", "/mhf4u-online-course-help/"), ("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/")],
     },
     {
-        "slug": "exponent-laws-guide", "kind": "guide", "card": "Grade 9–11 Math", "published": "2026-11-15",
-        "title": "Exponent Laws Explained: Grade 10–11 Math (Ontario) | QueensCoaching",
-        "desc": "The exponent laws explained in plain English, with examples: product, quotient, power, zero, negative and rational exponents. Where they appear in Ontario MTH1W, MPM2D, MCR3U and MHF4U, and the mistakes that cost marks.",
-        "h1": "Exponent laws explained (Grade 10–11 math)",
+        "slug": "exponent-laws-guide", "kind": "guide", "card": "Grade 9–12 Math", "published": "2026-11-15", "updated": "2026-12-04", 
+        "title": "Exponent Laws: Rules, Examples & Practice Questions (Grades 9–12) | QueensCoaching",
+        "desc": "All the exponent laws in one table, with examples and practice questions with answers: product, quotient, power, zero, negative and rational exponents. Where they appear in Ontario MTH1W, MPM2D, MCR3U and MHF4U, and the mistakes that cost marks.",
+        "h1": "Exponent laws: rules, examples and practice questions",
         "sub": "A plain-English guide for Ontario students and parents: every exponent law with an example, where each one shows up in high school math, and the mistakes that cost the most marks.",
         "answer": "Exponent laws are shortcuts for working with powers. When you multiply powers with the same base you add the exponents, when you divide you subtract them, and when you raise a power to a power you multiply them. Zero, negative and fractional exponents follow from these same rules, and they matter in every Ontario math course from Grade 9 to Grade 12.",
         "sections": [
-            ("What is an exponent?", """<p>A power has a <strong>base</strong> and an <strong>exponent</strong>. In 2<sup>5</sup>, the base is 2 and the exponent is 5, which means 2 × 2 × 2 × 2 × 2 = 32. The exponent tells you how many times the base is used as a factor.</p>
-<p>Every exponent law comes from that one idea. If your teen ever forgets a law, they can write the powers out the long way and see the pattern again. That habit alone fixes many mistakes.</p>"""),
-            ("The exponent laws, with examples", """<div class="table-wrap"><table class="compare"><thead><tr><th>Law</th><th>Rule</th><th>Example</th></tr></thead><tbody>
+            ("Exponent laws at a glance", """<div class="table-wrap"><table class="compare"><thead><tr><th>Law</th><th>Rule</th><th>Example</th></tr></thead><tbody>
 <tr><td>Product law</td><td>a<sup>m</sup> × a<sup>n</sup> = a<sup>m+n</sup></td><td>x<sup>3</sup> × x<sup>4</sup> = x<sup>7</sup></td></tr>
 <tr><td>Quotient law</td><td>a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup> (a ≠ 0)</td><td>5<sup>6</sup> ÷ 5<sup>2</sup> = 5<sup>4</sup></td></tr>
 <tr><td>Power of a power</td><td>(a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup></td><td>(y<sup>2</sup>)<sup>5</sup> = y<sup>10</sup></td></tr>
@@ -174,6 +173,8 @@ GUIDES = [
 <tr><td>Rational exponent</td><td>a<sup>1/n</sup> = ⁿ√a, and a<sup>m/n</sup> = (ⁿ√a)<sup>m</sup></td><td>8<sup>2/3</sup> = (∛8)<sup>2</sup> = 4</td></tr>
 </tbody></table></div>
 <p>The product, quotient and power laws only work when the <strong>bases are the same</strong>. 2<sup>3</sup> × 3<sup>2</sup> cannot be combined into one power; you work out each part: 8 × 9 = 72.</p>"""),
+            ("What is an exponent?", """<p>A power has a <strong>base</strong> and an <strong>exponent</strong>. In 2<sup>5</sup>, the base is 2 and the exponent is 5, which means 2 × 2 × 2 × 2 × 2 = 32. The exponent tells you how many times the base is used as a factor.</p>
+<p>Every exponent law comes from that one idea. If your teen ever forgets a law, they can write the powers out the long way and see the pattern again. That habit alone fixes many mistakes.</p>"""),
             ("Where do exponent laws show up in Ontario math?", """<ul><li><strong>Grade 9 (MTH1W):</strong> the Number strand introduces powers and the patterns behind the exponent laws.</li>
 <li><strong>Grade 10 (MPM2D):</strong> exponent laws are used constantly when expanding, simplifying and factoring expressions such as 3x<sup>2</sup>(2x − 5) in the quadratics unit.</li>
 <li><strong>Grade 11 (MCR3U):</strong> the Exponential Functions strand extends the laws to zero, negative and rational exponents, then uses them for exponential growth and decay.</li>
@@ -195,6 +196,21 @@ GUIDES = [
 <li><strong>Turn roots into exponents.</strong> In Grade 11 and 12, writing √x as x<sup>1/2</sup> makes most questions easier.</li>
 <li><strong>Practise mixed questions.</strong> Tests mix all the laws together, so practice should too.</li>
 <li><strong>Check with numbers.</strong> If unsure, test the rule with small numbers, like 2<sup>2</sup> × 2<sup>3</sup> = 4 × 8 = 32 = 2<sup>5</sup>.</li></ul>"""),
+            ("Practice questions (with answers)", """<p>Try these without a calculator, then open each answer to check.</p>
+<ol><li>Simplify x<sup>5</sup> × x<sup>3</sup></li>
+<li>Simplify (3a<sup>2</sup>)<sup>3</sup></li>
+<li>Simplify 12x<sup>7</sup> ÷ 4x<sup>2</sup></li>
+<li>Evaluate 4<sup>−2</sup></li>
+<li>Evaluate 27<sup>2/3</sup></li>
+<li>Solve 2<sup>x+1</sup> = 32</li></ol>
+<details><summary>Show answers</summary><ol>
+<li>x<sup>8</sup> (same base, so add the exponents: 5 + 3)</li>
+<li>27a<sup>6</sup> (cube the 3 as well as the a<sup>2</sup>)</li>
+<li>3x<sup>5</sup> (divide the coefficients, subtract the exponents)</li>
+<li>1/16 (a negative exponent means the reciprocal: 1/4<sup>2</sup>)</li>
+<li>9 (the cube root of 27 is 3, and 3<sup>2</sup> = 9)</li>
+<li>x = 4 (32 = 2<sup>5</sup>, so x + 1 = 5)</li></ol></details>
+<p>Got all six? The basics are solid. Missed two or more? That is usually a Grade 9 or 10 gap, and it will show up again in Grade 11 Functions.</p>"""),
             ("What parents can do", """<p>You do not need to remember the rules to help:</p>
 <ul><li>Ask your teen to explain why x<sup>0</sup> = 1. If they can explain it, they understand it; if not, that is a gap worth fixing.</li>
 <li>Encourage ten minutes of mixed practice a few times a week rather than one long session before a test.</li>
@@ -204,6 +220,7 @@ GUIDES = [
         "faq": [
             ("Which grade learns exponent laws in Ontario?", "Powers and the patterns behind the exponent laws start in Grade 9 Math (MTH1W). They are used throughout Grade 10 (MPM2D) and extended to negative and rational exponents in Grade 11 Functions (MCR3U)."),
             ("Why does anything to the power of zero equal 1?", "Because dividing a power by itself gives 1, and the quotient law gives an exponent of zero. For example, 4 cubed divided by 4 cubed is 1, and it is also 4 to the power of 0. The rule applies to any non-zero base."),
+            ("What are the 7 exponent laws?", "The main laws are the product law, quotient law, power of a power, power of a product, power of a quotient, zero exponent and negative exponent. Rational (fractional) exponents extend them to roots. The table at the top of this page shows each one with an example."),
             ("Do exponent laws matter in Grade 12?", "Yes. Logarithms in MHF4U are built on exponent laws, and the power rule for derivatives in MCV4U depends on writing roots and fractions as exponents."),
             ("Can you help if my child keeps making exponent mistakes?", "Yes. We find exactly which law or step is causing the errors and fix it while covering the current course, 1-on-1 in Ottawa or online."),
         ],
@@ -263,13 +280,23 @@ GUIDES = [
         "related": [("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("Is MHF4U hard?", "Guide", "/is-mhf4u-hard/"), ("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/"), ("Math", "Tutor in Ottawa", "/math-tutor-ottawa/")],
     },
     {
-        "slug": "grade-12-courses-for-university-ontario", "kind": "guide", "card": "University planning", "published": "2026-11-15",
-        "title": "Which Grade 12 Courses Do I Need for Engineering or Health Sciences in Ontario? | QueensCoaching",
-        "desc": "Which Grade 12 (4U) courses Ontario engineering, health science, nursing and life science programs usually ask for, the Grade 11 prerequisites behind them, and how to plan from Grade 10. A plain-English guide for families.",
-        "h1": "Which Grade 12 courses do I need for engineering or health sciences in Ontario?",
-        "sub": "A plain-English planning guide for Ontario families: the Grade 12 courses these programs usually ask for, the Grade 11 courses that lead to them, and when to start planning.",
+        "slug": "grade-12-courses-for-university-ontario", "kind": "guide", "card": "University planning", "published": "2026-11-15", "updated": "2026-12-04", 
+        "title": "Grade 12 Courses Needed for University in Ontario (Parent Guide) | QueensCoaching",
+        "desc": "Which Grade 12 courses Ontario universities usually ask for, by program: engineering, health sciences, nursing, life sciences, computer science and business. Grade 11 prerequisites, the top 6 average, and when to start planning.",
+        "h1": "Grade 12 courses needed for university in Ontario",
+        "sub": "A plain-English planning guide for Ontario families: the Grade 12 courses engineering, health science, science and business programs usually ask for, the Grade 11 courses that lead to them, and when to start planning.",
+        "cta": ('<div class="inline-cta"><p>Planning Grade 11 and 12 math and science? A free assessment checks the foundations behind these courses, '
+                'and we talk through which courses lead where. Written plan within 24 hours.</p><a class="btn btn-gold" href="/book/">Book Free Assessment</a></div>'),
         "answer": "Most Ontario engineering programs ask for Grade 12 English (ENG4U), Advanced Functions (MHF4U), Calculus and Vectors (MCV4U), Chemistry (SCH4U) and Physics (SPH4U). Health science, nursing and life science programs usually ask for English, Biology (SBI4U), Chemistry (SCH4U) and at least one Grade 12 math. Requirements differ by program and university, so always confirm each one before choosing courses.",
         "sections": [
+            ("Quick answer: Grade 12 courses by program", """<div class="table-wrap"><table class="compare"><thead><tr><th>Program area</th><th>Grade 12 courses usually asked for</th></tr></thead><tbody>
+<tr><td>Almost every program</td><td>ENG4U English</td></tr>
+<tr><td>Engineering</td><td>ENG4U, MHF4U, MCV4U, SCH4U, SPH4U</td></tr>
+<tr><td>Health sciences, nursing, life sciences</td><td>ENG4U, SBI4U, SCH4U and at least one Grade 12 math (often MHF4U)</td></tr>
+<tr><td>Computer science</td><td>ENG4U, MHF4U and MCV4U, at many universities</td></tr>
+<tr><td>Business and commerce</td><td>ENG4U and MHF4U; some also ask for MCV4U or MDM4U</td></tr>
+</tbody></table></div>
+<p>These are common patterns, not official rules. Requirements change and differ by university and program, so always confirm on ouinfo.ca and each university's admission page.</p>"""),
             ("How Ontario university admission works", """<p>Ontario universities usually look at two things:</p>
 <ul><li><strong>Program prerequisites</strong>: specific Grade 12 University (U) or University/College (M) courses that a program requires, such as MCV4U for engineering.</li>
 <li><strong>An admission average</strong>: many universities calculate it from your six best Grade 12 U or M courses, including the required ones.</li></ul>
@@ -307,30 +334,48 @@ GUIDES = [
             ("Do I need both MHF4U and MCV4U for engineering?", "For most Ontario engineering programs, yes. MCV4U is usually required, and MHF4U must be taken before or at the same time as it. Always check each program's admission requirements."),
             ("Do health science programs need Physics?", "Some do and many do not. Most ask for Biology, Chemistry and at least one Grade 12 math. Check each program, since health science requirements vary widely."),
             ("Can I take a Grade 12 course in summer school or online?", "Many students do. Some competitive programs look at when and how courses were taken, so check the program's admission page and talk with your guidance counsellor."),
+            ("What Grade 12 courses do I need for university in Ontario?", "Almost every Ontario university program asks for Grade 12 English (ENG4U), plus program-specific U or M courses: for example MHF4U and MCV4U for engineering and computer science, and SBI4U and SCH4U for health sciences. Always check each program's requirements on ouinfo.ca."),
             ("Does QueensCoaching help with course planning?", "We are a tutoring service, not a guidance office, but in the free assessment we can talk through which math and science courses lead where. Your school's guidance counsellor and each university are the official sources."),
         ],
         "related": [("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SPH4U", "Grade 12 Physics", "/sph4u-physics-tutor-ottawa/"), ("SBI4U", "Grade 12 Biology", "/sbi4u-biology-tutor-ottawa/"), ("Is MCV4U hard?", "Guide", "/is-mcv4u-hard/"), ("Top 6 average", "Guide", "/top-6-average-ontario-university/")],
     },
     {
         "slug": "chemistry-tutor-ottawa", "kind": "hub", "card": "Grade 11 & 12 Chemistry",
-        "title": "Chemistry Tutor in Ottawa: Grade 11 & 12 (SCH3U, SCH4U, SCH4C) | QueensCoaching",
-        "desc": "1-on-1 Chemistry tutoring in Ottawa and online for Grade 11 and 12: SCH3U, SCH4U and SCH4C. Personalized notes and stationery included. Kanata, Barrhaven, Orléans, Nepean and Stittsville. Book a free assessment.",
-        "h1": "Chemistry tutor in Ottawa for Grade 11 &amp; 12",
-        "sub": "Our signature program: personalized 1-on-1 SCH3U, SCH4U and SCH4C coaching, in person across Ottawa or live online. We fix the basics while we cover the curriculum.",
-        "answer": "QueensCoaching offers 1-on-1 Grade 11 and 12 Chemistry tutoring in Ottawa and online, following the Ontario curriculum unit by unit. Every student starts with a free assessment and gets personalized notes, stationery and practice tests.",
+        "title": "Private & Online Chemistry Tutor in Ottawa: Grade 11–12 | QueensCoaching",
+        "desc": "Private 1-on-1 Chemistry tutoring in Ottawa, in person or live online, for Grade 11 and 12: SCH3U, SCH4U and SCH4C. January exam prep, personalized notes and every practice test corrected. Book a free assessment.",
+        "h1": "Private &amp; online chemistry tutor in Ottawa",
+        "sub": "Our signature program: private 1-on-1 Grade 11 and 12 Chemistry coaching (SCH3U, SCH4U and SCH4C), in person across Ottawa or live online. We fix the basics while we cover the curriculum.",
+        "answer": "QueensCoaching offers private 1-on-1 Grade 11 and 12 Chemistry tutoring in Ottawa, in person or live online, following the Ontario curriculum unit by unit. Every student starts with a free assessment, then gets a written plan within 24 hours, personalized notes, stationery and corrected practice tests.",
+        "cta": ('<div class="inline-cta"><p>Stuck on the mole, stoichiometry or equilibrium? A free assessment finds the exact gaps, '
+                'and you get a written plan within 24 hours.</p><a class="btn btn-gold" href="/book/">Book Free Assessment</a></div>'),
         "sections": [
             ("Chemistry courses we coach", """<div class="grid" style="margin-top:8px">
 <article class="card card-feature"><span class="tag">SCH3U</span><h3>Grade 11 Chemistry</h3><p>Bonding, reactions, the mole, solutions and gases.</p><a class="card-link" href="/sch3u-chemistry-tutor-ottawa/">View SCH3U →</a></article>
 <article class="card card-feature"><span class="tag">SCH4U</span><h3>Grade 12 Chemistry</h3><p>Organic, structure and properties, energy and rates, equilibrium, electrochemistry.</p><a class="card-link" href="/sch4u-chemistry-tutor-ottawa/">View SCH4U →</a></article>
 <article class="card card-feature"><span class="tag">SCH4C</span><h3>Grade 12 College Chemistry</h3><p>Practical chemistry for college pathways.</p><a class="card-link" href="/sch4c-college-chemistry-tutor-ottawa/">View SCH4C →</a></article>
 </div>"""),
-            ("Why Chemistry is our signature program", """<p>Chemistry is where many students hit a wall, and it opens the door to health, science and engineering programs. Founder and lead coach <a href="/about-harleen-kaur/">Harleen Kaur</a> holds a B.Sc. and M.Sc. with a background in pharmacy, and personally coaches Grade 11 and 12 Chemistry.</p>
+            ("Private 1-on-1 chemistry tutoring", """<p>Every session is private: one coach and one student, never a group. That matters in Chemistry, because most lost marks come from one or two specific gaps, such as writing formulas, balancing equations or unit conversions, that a classroom cannot slow down for.</p>
+<ul><li><strong>Built around your teen's course:</strong> we follow their SCH3U, SCH4U or SCH4C unit, teacher's pace and upcoming tests.</li>
+<li><strong>Gaps first:</strong> the free assessment checks the Grade 10 Science and Math skills chemistry depends on.</li>
+<li><strong>Clear for parents:</strong> a written plan within 24 hours, then a monthly progress note.</li></ul>"""),
+            ("Why Chemistry is our signature program", """<p>Chemistry is where many students hit a wall, and it opens the door to health, science and engineering programs. Founder and lead coach <a href="/about-harleen-kaur/">Harleen Kaur</a> is a current private high school teacher who teaches Chemistry, Biology and Math, and holds a B.Sc. and M.Sc. with a background in pharmacy. She personally coaches Grade 11 and 12 Chemistry.</p>
 <ul><li>A starting check of Grade 10 Science and Math gaps</li>
 <li>Personalized notes for every unit, kept in a binder</li>
 <li>All stationery included</li>
 <li>Practice tests before every school test and the final exam</li>
 <li>Stoichiometry and equation-balancing drills</li>
 <li>A monthly progress note for parents</li></ul>"""),
+            ("Online chemistry tutoring for Ottawa students", """<p>Busy timetable, winter roads or a long drive? Ottawa students can take the same private Chemistry coaching live online:</p>
+<ul><li>Live video with a shared whiteboard, so the coach sees every step of a stoichiometry or equilibrium problem as it is written</li>
+<li>Personalized notes and corrected practice tests sent digitally</li>
+<li>Easy to switch between in-person and online sessions</li></ul>
+<p>Students outside Ottawa can see our <a href="/online-chemistry-tutor-ontario/">online Chemistry tutoring for Ontario</a>.</p>"""),
+            ("January exam prep for SCH3U and SCH4U", """<p>Semester 1 exams usually fall in late January, and Chemistry finals pull every unit together. A typical exam-prep plan:</p>
+<ul><li><strong>Find the weak units first</strong> with a short diagnostic, not a full re-teach of the course.</li>
+<li><strong>SCH3U:</strong> naming and formulas, balancing equations, the mole and stoichiometry, solution concentration and the gas laws.</li>
+<li><strong>SCH4U:</strong> organic naming and reactions, energy changes and rates, equilibrium and K calculations, and electrochemistry.</li>
+<li><strong>Timed practice exams</strong>, corrected, with every mistake redone.</li></ul>
+<p>Exam dates and formats vary by school, so we start from your teen's own schedule. Our guide <a href="/how-to-prepare-for-january-exams/">How to prepare for January exams</a> has a four-week plan.</p>"""),
             ("In person across Ottawa, or online", """<p>We coach Chemistry students in person in <a href="/tutor-kanata-ottawa/">Kanata</a>, <a href="/tutor-barrhaven-ottawa/">Barrhaven</a>, <a href="/tutor-orleans-ottawa/">Orléans</a>, <a href="/tutor-nepean-ottawa/">Nepean</a> and <a href="/tutor-stittsville-ottawa/">Stittsville</a>, and live online anywhere. See <a href="/online-chemistry-tutor-ontario/">online Chemistry tutoring</a>.</p>"""),
             ("Parent guides", """<p>Start with our plain-English guides: <a href="/is-sch3u-hard/">Is SCH3U hard?</a> and <a href="/sch3u-vs-sch4u/">SCH3U vs SCH4U</a>.</p>"""),
         ],
@@ -339,8 +384,11 @@ GUIDES = [
             ("Is tutoring 1-on-1?", "Yes. Every session is one coach and one student, in person in Ottawa or live online."),
             ("How much does Chemistry tutoring cost?", "Every student's needs are different, so we share pricing after the free assessment, along with a written plan."),
             ("Can you help with Waterloo chemistry contests?", "Yes. We offer optional practice for the Waterloo Avogadro Exam (Grade 11) and Chem 13 News Exam (Grade 12)."),
+            ("Do you offer private chemistry tutoring online for Ottawa students?", "Yes. Ottawa students can take the same private 1-on-1 Chemistry coaching live online by video with a shared whiteboard, or mix online and in-person sessions."),
+            ("Can you help my teen prepare for the January chemistry exam?", "Yes. We start with a free assessment to find the weakest units, then build a plan with targeted review and timed, corrected practice exams. Starting several weeks before the exam gives the most time to fix gaps."),
+            ("Who teaches the chemistry sessions?", "Grade 11 and 12 Chemistry is coached by founder and lead coach Harleen Kaur, a current private high school teacher with a B.Sc. and M.Sc. and a background in pharmacy."),
         ],
-        "related": [("SCH3U", "Grade 11 Chemistry", "/sch3u-chemistry-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SCH4C", "College Chemistry", "/sch4c-college-chemistry-tutor-ottawa/"), ("SBI4U", "Grade 12 Biology", "/sbi4u-biology-tutor-ottawa/")],
+        "related": [("SCH3U", "Grade 11 Chemistry", "/sch3u-chemistry-tutor-ottawa/"), ("SCH4U", "Grade 12 Chemistry", "/sch4u-chemistry-tutor-ottawa/"), ("SCH4C", "College Chemistry", "/sch4c-college-chemistry-tutor-ottawa/"), ("Is SCH3U hard?", "Guide", "/is-sch3u-hard/"), ("January exams", "Guide", "/how-to-prepare-for-january-exams/"), ("Online Chemistry", "Ontario", "/online-chemistry-tutor-ontario/")],
     },
     {
         "slug": "online-chemistry-tutor-ontario", "kind": "hub", "online": True, "card": "Online Chemistry tutoring",
@@ -931,11 +979,12 @@ def guide_page(g):
                 html = html.replace(token, fn())
         secs += f"<h2>{e(h)}</h2>\n{html}\n"
         if i == 1:
-            secs += INLINE_CTA + "\n"
+            secs += g.get("cta", INLINE_CTA) + "\n"
     faqs = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
     related = "".join(f'<a class="pill" href="{h}"><strong>{e(a)}</strong> {e(b)}</a>' for a, b, h in g["related"])
     pub = g.get("published", PUBLISHED)
-    byline = f'<p class="byline">QueensCoaching parent guide · Updated {month_year(pub)}</p>' if is_guide else ""
+    upd = g.get("updated", pub)
+    byline = f'<p class="byline">QueensCoaching parent guide · Updated {month_year(upd)}</p>' if is_guide else ""
     body = f'''<section class="brand">
   {breadcrumb([("Home", "/"), crumb_mid, (g["h1"].replace("&amp;", "&"), None)])}
   <div class="wrap page-hero">
@@ -968,7 +1017,7 @@ def guide_page(g):
     crumbs = crumbs_ld([("Home", "/"), crumb_mid, (g["h1"].replace("&amp;", "&"), path)])
     if is_guide:
         main_ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
-                   "url": SITE + path, "datePublished": pub, "dateModified": pub, "inLanguage": "en-CA",
+                   "url": SITE + path, "datePublished": pub, "dateModified": upd, "inLanguage": "en-CA",
                    "author": {"@type": "Organization", "name": "QueensCoaching", "url": SITE + "/"},
                    "publisher": {"@type": "Organization", "@id": f"{SITE}/#business", "name": "QueensCoaching", "logo": {"@type": "ImageObject", "url": SITE + "/logo.png"}},
                    "image": SITE + "/og-image.png"}
