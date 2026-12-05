@@ -100,6 +100,24 @@ AREAS = [
             ("Are sessions available on evenings and weekends?", "Yes. Tell us your best times when you book the free assessment and we'll match you with a coach."),
         ],
     },
+    {
+        "slug": "tutor-findlay-creek-ottawa",
+        "name": "Findlay Creek",
+        "title": "Math & Science Tutor in Findlay Creek, Ottawa | Grade 9–12 | QueensCoaching",
+        "desc": "1-on-1 high school Math and Science tutoring in Findlay Creek, Ottawa: Grade 9 Math and EQAO, Grade 10 Math and Science, and Grade 11–12 courses. In-home or online, notes and stationery included. Book a free assessment.",
+        "h1": "High School Math & Science Tutor in Findlay Creek",
+        "intro": "1-on-1 Grade 9–12 Math, Chemistry, Biology and Physics tutoring for Findlay Creek families, in your home or live online. We build strong Grade 9 and 10 foundations for the Grade 11 and 12 courses ahead, with personalized notes and stationery included.",
+        "neighbourhoods": ["Findlay Creek Village", "Leitrim", "Blossom Park", "Greely"],
+        "schools": [("Riverside South Secondary School", "OCDSB"), ("St. Francis Xavier High School", "OCSB")],
+        "local_angle": "Findlay Creek is a young, growing community, and many families here have children moving from Grade 8 into high school. Riverside South Secondary School, which serves Findlay Creek, opened in September 2025 for Grades 7 to 10 and is adding a grade each year until it reaches Grade 12 in September 2027. For students in those first classes, solid Grade 9 and 10 Math and Science now is what makes Grade 11 and 12 university courses manageable later, so that is where we put extra focus.",
+        "featured": ["mth1w-grade-9-math-tutor-ottawa", "mpm2d-math-tutor-ottawa", "snc2d-grade-10-science-tutor-ottawa", "sch3u-chemistry-tutor-ottawa"],
+        "faq": [
+            ("Do you come to our home in Findlay Creek?", "Yes. We offer in-home sessions in Findlay Creek and nearby Leitrim, Blossom Park and Greely, as well as live online sessions."),
+            ("My child is in Grade 8. Is it too early to start?", "Not at all. Our focus is Grade 9–12, and we also offer Grade 1–8 tutoring, so a Grade 8 student can strengthen fractions, integers and algebra before Grade 9 Math (MTH1W) and the EQAO assessment."),
+            ("Which Grade 10 courses matter most for university?", "Grade 10 academic Math (MPM2D) and Science (SNC2D) lead to the Grade 11 university courses, such as MCR3U, SCH3U, SBI3U and SPH3U, that most science, engineering and health programs build on."),
+            ("Do you tutor students from any school near Findlay Creek?", "Yes. We tutor by Ontario course code, so we can help students from any public, Catholic, French-language or private school."),
+        ],
+    },
 ]
 
 BOARD = {"OCDSB": "Ottawa-Carleton District School Board", "OCSB": "Ottawa Catholic School Board"}
@@ -237,7 +255,7 @@ def page(a):
 
 <section style="padding-bottom:80px"><div class="wrap">
   <h2 style="margin:0 0 16px;font-size:20px">Other areas we serve</h2>
-  <div class="pills">{other}<a class="pill" href="/areas/">Online, anywhere</a></div>
+  <div class="pills">{other}<a class="pill" href="/online-tutoring-ontario/">Online, anywhere in Ontario</a></div>
 </div></section>
 
 <section class="section brand cta"><div class="wrap narrow">

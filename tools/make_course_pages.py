@@ -10,7 +10,7 @@ FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfSMPITgPyIUz1aoePzP-xrCxtcTHLr
 COURSES = [
     {
         "slug": "sch4u-chemistry-tutor-ottawa",
-        "guides": [("SCH3U vs SCH4U", "/sch3u-vs-sch4u/"), ("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/")],
+        "guides": [("SCH3U vs SCH4U", "/sch3u-vs-sch4u/"), ("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("Online Chemistry tutor", "/online-chemistry-tutor-ontario/")],
                 "code": "SCH4U", "short": "Grade 12 Chemistry",
         "title": "SCH4U Chemistry Tutor in Ottawa & Online | QueensCoaching",
         "desc": "1-on-1 Grade 12 Chemistry (SCH4U) tutoring in Ottawa and online. Every unit from organic chemistry to electrochemistry, with personalized notes and stationery included. Book a free assessment.",
@@ -62,7 +62,7 @@ COURSES = [
     },
     {
         "slug": "sbi4u-biology-tutor-ottawa",
-        "guides": [("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/")],
+        "guides": [("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/")],
         "code": "SBI4U", "short": "Grade 12 Biology",
         "crumb_name": "Biology", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 12 · University",
         "title": "SBI4U Biology Tutor in Ottawa & Online | QueensCoaching",
@@ -89,7 +89,7 @@ COURSES = [
     },
     {
         "slug": "mpm2d-math-tutor-ottawa",
-        "guides": [("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "guides": [("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/"), ("Online Math tutor", "/online-math-tutor-ontario/")],
         "code": "MPM2D", "short": "Grade 10 Math",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 10 · Advanced (academic)",
         "unit_label": "Strand",
@@ -115,7 +115,7 @@ COURSES = [
     },
     {
         "slug": "mth1w-grade-9-math-tutor-ottawa",
-        "guides": [("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "guides": [("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/")],
         "code": "MTH1W", "short": "Grade 9 Math",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 9 · EQAO prep included",
         "unit_label": "Strand",
@@ -143,7 +143,7 @@ COURSES = [
     },
     {
         "slug": "mhf4u-advanced-functions-tutor-ottawa",
-        "guides": [("Is MHF4U hard?", "/is-mhf4u-hard/"), ("Is MCV4U hard?", "/is-mcv4u-hard/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "guides": [("Is MHF4U hard?", "/is-mhf4u-hard/"), ("Taking MHF4U online or in summer school?", "/mhf4u-online-course-help/"), ("Is MCV4U hard?", "/is-mcv4u-hard/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Online Math tutor", "/online-math-tutor-ontario/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
                 "code": "MHF4U", "short": "Advanced Functions",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 12 · University",
         "unit_label": "Strand",
@@ -170,7 +170,7 @@ COURSES = [
     },
     {
         "slug": "mcv4u-calculus-vectors-tutor-ottawa",
-        "guides": [("Is MCV4U hard?", "/is-mcv4u-hard/"), ("Is MHF4U hard?", "/is-mhf4u-hard/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "guides": [("Is MCV4U hard?", "/is-mcv4u-hard/"), ("Is MHF4U hard?", "/is-mhf4u-hard/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("Online Math tutor", "/online-math-tutor-ontario/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
         "code": "MCV4U", "short": "Calculus & Vectors",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 12 · University",
         "unit_label": "Strand",
@@ -196,7 +196,7 @@ COURSES = [
     },
     {
         "slug": "sph4u-physics-tutor-ottawa",
-        "guides": [("Physics tutor in Ottawa", "/physics-tutor-ottawa/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/")],
+        "guides": [("Is SPH4U hard?", "/is-sph4u-hard/"), ("Online Physics tutor", "/online-physics-tutor-ontario/"), ("Physics tutor in Ottawa", "/physics-tutor-ottawa/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/")],
         "code": "SPH4U", "short": "Grade 12 Physics",
         "crumb_name": "Physics", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 12 · University",
         "title": "SPH4U Physics Tutor in Ottawa & Online | QueensCoaching",
@@ -303,7 +303,7 @@ COURSES = [
     },
     {
         "slug": "sph3u-physics-tutor-ottawa",
-        "guides": [("Physics tutor in Ottawa", "/physics-tutor-ottawa/")],
+        "guides": [("Physics tutor in Ottawa", "/physics-tutor-ottawa/"), ("Online Physics tutor", "/online-physics-tutor-ontario/"), ("Is SPH4U hard?", "/is-sph4u-hard/")],
         "code": "SPH3U", "short": "Grade 11 Physics",
         "crumb_name": "Physics", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 11 · University",
         "title": "SPH3U Physics Tutor in Ottawa & Online | QueensCoaching",
@@ -355,6 +355,60 @@ COURSES = [
         ],
         "related": [("SNC1W", "Grade 9 Science", None), ("SCH3U", "Grade 11 Chemistry", "/sch3u-chemistry-tutor-ottawa/"), ("SBI3U", "Grade 11 Biology", "/sbi3u-biology-tutor-ottawa/"), ("SPH3U", "Grade 11 Physics", "/sph3u-physics-tutor-ottawa/"), ("MPM2D", "Grade 10 Math", "/mpm2d-math-tutor-ottawa/")],
     },
+    {
+        "slug": "mfm2p-grade-10-applied-math-tutor-ottawa",
+        "guides": [("Online Math tutor", "/online-math-tutor-ontario/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "code": "MFM2P", "short": "Grade 10 Applied Math",
+        "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 10 · Applied",
+        "unit_label": "Strand",
+        "title": "MFM2P Grade 10 Applied Math Tutor in Ottawa & Online | QueensCoaching",
+        "desc": "1-on-1 Grade 10 Applied Math (MFM2P) tutoring in Ottawa and online. Linear relations, quadratics, measurement and trigonometry, with personalized notes and stationery included. Book a free assessment.",
+        "h1": "Grade 10 Applied Math (MFM2P) Tutor in Ottawa & Online",
+        "intro": "Personalized 1-on-1 MFM2P coaching for Grade 10 Foundations of Mathematics (applied). We keep math practical and rebuild Grade 9 skills while covering every strand. Notes and stationery included.",
+        "facts": [("Course", "Foundations of Mathematics, Grade 10, Applied"), ("Prerequisite", "MTH1W, Grade 9 Math"), ("Strands", "Measurement and trigonometry, linear relations, quadratic relations"), ("Leads to", "MBF3C (college) or MCF3M (university/college)"), ("Format", "1-on-1, in person in Ottawa or online")],
+        "units": [
+            ("Measurement & Trigonometry", "Similar triangles, the primary trig ratios, metric and imperial units, and surface area and volume of 3D shapes.", "ratios, proportions and rearranging formulas"),
+            ("Modelling Linear Relations", "Graphing lines, slope and intercepts, writing equations of lines, and solving linear systems by graphing and by algebra.", "Grade 9 linear relations and solving equations"),
+            ("Quadratic Relations", "Graphing parabolas, expanding and factoring simple quadratics, and solving real-world problems with quadratic relations.", "integers, the distributive property and exponents"),
+        ],
+        "plus": "Unit test and final exam prep, help with real-world word problems, and a smooth start to Grade 11 math.",
+        "gap_line": "MFM2P is hands-on, but every strand still uses algebra. Most struggles trace back to Grade 9 skills like integers, fractions or solving equations, so we check those in the free assessment and fix them as we go.",
+        "faq": [
+            ("What is the difference between MFM2P and MPM2D?", "MFM2P is the applied Grade 10 course, with more real-world, hands-on problems. MPM2D is the academic course and leads to MCR3U. We tutor both and can help you think through the choice."),
+            ("What can students take after MFM2P?", "MFM2P usually leads to MBF3C (Foundations for College Mathematics) or MCF3M (Functions and Applications). MCF3M can lead to Grade 12 courses such as MDM4U. Check pathways with your guidance counsellor."),
+            ("Can a student move from MFM2P to MCR3U later?", "MCR3U normally requires MPM2D. Schools decide on options such as a transfer course, so ask your guidance counsellor. We can help strengthen the skills a switch would need."),
+            ("When should we start tutoring?", "At the start of the semester, or before the quadratic relations strand, where expanding and factoring first appear."),
+        ],
+        "related": [("MTH1W", "Grade 9 Math", "/mth1w-grade-9-math-tutor-ottawa/"), ("MPM2D", "Grade 10 Math", "/mpm2d-math-tutor-ottawa/"), ("MBF3C", "Grade 11 College Math", None), ("MCF3M", "Functions & Applications", None), ("SNC2D", "Grade 10 Science", "/snc2d-grade-10-science-tutor-ottawa/")],
+    },
+    {
+        "slug": "mdm4u-data-management-tutor-ottawa",
+        "guides": [("How the top 6 average works", "/top-6-average-ontario-university/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("Online Math tutor", "/online-math-tutor-ontario/")],
+        "code": "MDM4U", "short": "Data Management",
+        "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 12 · University",
+        "unit_label": "Strand",
+        "title": "MDM4U Data Management Tutor in Ottawa & Online | QueensCoaching",
+        "desc": "1-on-1 Grade 12 Mathematics of Data Management (MDM4U) tutoring in Ottawa and online. Counting and probability, probability distributions, statistics and the culminating investigation, with personalized notes and stationery included. Book a free assessment.",
+        "h1": "Data Management (MDM4U) Tutor in Ottawa & Online",
+        "intro": "Personalized 1-on-1 MDM4U coaching for Grade 12 Mathematics of Data Management. We make probability and statistics clear and guide students through the culminating investigation. Notes and stationery included.",
+        "facts": [("Course", "Mathematics of Data Management, Grade 12, University Preparation"), ("Prerequisite", "MCR3U, Functions, or MCF3M, Functions and Applications"), ("Strands", "Counting and probability, probability distributions, organizing and analysing data, culminating investigation"), ("Needed for", "Accepted or recommended by many business, health, social science and life science programs"), ("Format", "1-on-1, in person in Ottawa or online")],
+        "units": [
+            ("Counting & Probability", "The fundamental counting principle, permutations, combinations and the probability of combined events.", "fractions, factorials and organized listing"),
+            ("Probability Distributions", "Discrete distributions such as the binomial and hypergeometric, expected value, and the normal distribution.", "fractions, percentages and reading graphs"),
+            ("Organization of Data for Analysis", "Types of data, sampling methods and bias, and organizing data in tables and graphs.", "building and reading graphs"),
+            ("Statistical Analysis", "Measures of centre and spread, z-scores, correlation and regression, and judging claims made with statistics.", "substituting into formulas and linear relations"),
+            ("Culminating Data Management Investigation", "Posing a question, collecting and analysing data, and presenting and critiquing the findings.", "report writing and spreadsheet skills"),
+        ],
+        "plus": "Unit test and final exam prep, step-by-step guidance on the culminating investigation (the work stays the student's own), and calculator and spreadsheet skills.",
+        "gap_line": "MDM4U uses less algebra than MHF4U, but probability questions trip up students who rush. Most struggles come from fractions, percentages or reading a question carefully, so we check those in the free assessment and fix them as we go.",
+        "faq": [
+            ("Is MDM4U easier than MHF4U or MCV4U?", "Many students find it less abstract, with less algebra, but probability needs careful reasoning and the culminating investigation takes steady work. It suits students who like real-world data."),
+            ("Do universities accept MDM4U?", "Many Ontario business, health science, social science and life science programs accept or recommend MDM4U, and some require it. Engineering and math programs usually require MCV4U instead. Check each program's admission requirements."),
+            ("Can you help with the culminating investigation?", "Yes. We help students choose a workable question, plan their data collection and use statistics correctly. The investigation stays the student's own work."),
+            ("Can you help with online or summer school MDM4U?", "Yes. We follow the same Ontario curriculum whether your child takes MDM4U in day school, summer school or online."),
+        ],
+        "related": [("MCR3U", "Grade 11 Functions", "/mcr3u-functions-tutor-ottawa/"), ("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("MCF3M", "Functions & Applications", None), ("SBI4U", "Grade 12 Biology", "/sbi4u-biology-tutor-ottawa/")],
+    },
 ]
 
 e = html.escape
@@ -381,9 +435,9 @@ WA_ICON = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidd
 # ---------- Shared site menu (used by every generated page) ----------
 # To add a page to the menu, add it to the matching list below and re-run all generators.
 NAV_COURSES = [
-    ("Math", [("Grade 9 Math", "MTH1W", "/mth1w-grade-9-math-tutor-ottawa/"), ("Grade 10 Math", "MPM2D", "/mpm2d-math-tutor-ottawa/"),
+    ("Math", [("Grade 9 Math", "MTH1W", "/mth1w-grade-9-math-tutor-ottawa/"), ("Grade 10 Math", "MPM2D", "/mpm2d-math-tutor-ottawa/"), ("Grade 10 Applied Math", "MFM2P", "/mfm2p-grade-10-applied-math-tutor-ottawa/"),
               ("Grade 11 Functions", "MCR3U", "/mcr3u-functions-tutor-ottawa/"), ("Advanced Functions", "MHF4U", "/mhf4u-advanced-functions-tutor-ottawa/"),
-              ("Calculus & Vectors", "MCV4U", "/mcv4u-calculus-vectors-tutor-ottawa/")]),
+              ("Calculus & Vectors", "MCV4U", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Data Management", "MDM4U", "/mdm4u-data-management-tutor-ottawa/")]),
     ("Chemistry", [("Grade 11 Chemistry", "SCH3U", "/sch3u-chemistry-tutor-ottawa/"), ("Grade 12 Chemistry", "SCH4U", "/sch4u-chemistry-tutor-ottawa/"),
                    ("Grade 12 College Chemistry", "SCH4C", "/sch4c-college-chemistry-tutor-ottawa/")]),
     ("Biology", [("Grade 11 Biology", "SBI3U", "/sbi3u-biology-tutor-ottawa/"), ("Grade 12 Biology", "SBI4U", "/sbi4u-biology-tutor-ottawa/")]),
@@ -391,9 +445,11 @@ NAV_COURSES = [
     ("Science", [("Grade 10 Science", "SNC2D", "/snc2d-grade-10-science-tutor-ottawa/")]),
 ]
 NAV_AREAS = [("Kanata", "/tutor-kanata-ottawa/"), ("Barrhaven", "/tutor-barrhaven-ottawa/"), ("Orléans", "/tutor-orleans-ottawa/"),
-             ("Nepean", "/tutor-nepean-ottawa/"), ("Stittsville", "/tutor-stittsville-ottawa/"), ("Online, anywhere", "/online-chemistry-tutor-ontario/")]
-NAV_GUIDES = [("Is SCH3U hard?", "/is-sch3u-hard/"), ("Is MHF4U hard?", "/is-mhf4u-hard/"), ("Is MCV4U hard?", "/is-mcv4u-hard/"),
-              ("Exponent laws explained", "/exponent-laws-guide/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/")]
+             ("Nepean", "/tutor-nepean-ottawa/"), ("Stittsville", "/tutor-stittsville-ottawa/"), ("Findlay Creek", "/tutor-findlay-creek-ottawa/"),
+             ("Online, anywhere", "/online-tutoring-ontario/")]
+NAV_GUIDES = [("How to prepare for January exams", "/how-to-prepare-for-january-exams/"), ("How the top 6 average works", "/top-6-average-ontario-university/"),
+              ("Is SPH4U hard?", "/is-sph4u-hard/"), ("Is MCV4U hard?", "/is-mcv4u-hard/"), ("Is SCH3U hard?", "/is-sch3u-hard/"),
+              ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/")]
 
 TOPBAR = (
     '<div class="topbar"><div class="wrap">\n'
@@ -480,7 +536,7 @@ FOOTER = '''<footer class="site-footer">
     </div>
     <div class="footer-col"><strong>Courses</strong><a href="/math-tutor-ottawa/">Math tutor in Ottawa</a><a href="/chemistry-tutor-ottawa/">Chemistry tutor in Ottawa</a><a href="/physics-tutor-ottawa/">Physics tutor in Ottawa</a><a href="/sch4u-chemistry-tutor-ottawa/">SCH4U Chemistry</a><a href="/sbi4u-biology-tutor-ottawa/">SBI4U Biology</a><a href="/courses/">All courses</a></div>
     <div class="footer-col"><strong>Exam prep</strong><a href="/exam-prep/">January &amp; June exams</a><a href="/exam-prep/">EQAO Grade 9 Math</a><a href="/exam-prep/">SAT, ACT &amp; AP</a><a href="/exam-prep/">IB, GCSE &amp; A-levels</a><a href="/guides/">Parent guides</a></div>
-    <div class="footer-col"><strong>Areas</strong><a href="/tutor-orleans-ottawa/">Tutor in Orléans</a><a href="/tutor-kanata-ottawa/">Tutor in Kanata</a><a href="/tutor-barrhaven-ottawa/">Tutor in Barrhaven</a><a href="/tutor-nepean-ottawa/">Tutor in Nepean</a><a href="/tutor-stittsville-ottawa/">Tutor in Stittsville</a><a href="/areas/">All areas</a></div>
+    <div class="footer-col"><strong>Areas</strong><a href="/tutor-orleans-ottawa/">Tutor in Orléans</a><a href="/tutor-kanata-ottawa/">Tutor in Kanata</a><a href="/tutor-barrhaven-ottawa/">Tutor in Barrhaven</a><a href="/tutor-nepean-ottawa/">Tutor in Nepean</a><a href="/tutor-stittsville-ottawa/">Tutor in Stittsville</a><a href="/online-tutoring-ontario/">Online across Ontario</a><a href="/areas/">All areas</a></div>
     <div class="footer-col"><strong>Get started</strong><a href="/book/">Book a free assessment</a><a href="https://wa.me/16132976844">WhatsApp us</a><a href="/how-it-works/">How it works</a><a href="/book/#faq">FAQ</a><a href="https://g.page/r/CS7iYiJB7OacEBM/review" target="_blank" rel="noopener">Leave a Google review</a></div>
   </div>
   <div class="wrap footer-legal">
