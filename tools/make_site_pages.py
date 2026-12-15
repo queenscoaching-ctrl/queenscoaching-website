@@ -38,7 +38,7 @@ FAQ = [
     ("Are notes and stationery really included?", "Yes. Every student gets personalized notes for each unit plus notebooks, binders and practice worksheets at no extra cost."),
     ("How much does tutoring cost?", "Every student's needs are different, so we share pricing after the free assessment, together with a written plan for your child. There is no obligation."),
     ("What happens in the free assessment?", "We check the foundations your child's course depends on, find the gaps holding their marks back, and send you a written plan with a winning strategy within 24 hours."),
-    ("Does the EQAO Grade 9 Math assessment affect my child's mark?", "Yes. EQAO results are included in the final MTH1W course mark. We prepare students for its online format."),
+    ("Does the EQAO Grade 9 Math assessment affect my child's mark?", "Yes. Starting in the 2026–27 school year, EQAO is worth 20% of the final MTH1W course mark. We prepare students for its online format."),
     ("My child follows GCSE, IB or CBSE. Can you help?", "Yes. We coach GCSE, IGCSE, A-level, IB, CBSE and AP Math and Science online, in your time zone."),
     ("How do online sessions work?", "Live 1-on-1 video with a shared whiteboard. Notes are sent digitally, and stationery can be shipped within Canada."),
 ]
@@ -204,9 +204,9 @@ GROUPS = [
     ("math", "Math", "Grade 9–12", ["MTH1W", "MPM2D", "MFM2P", "MCR3U", "MHF4U", "MCV4U", "MDM4U"],
      [("MBF3C", "Grade 11 College Math"), ("MCF3M", "Functions & Applications"), ("MAP4C", "College Tech Math")]),
     ("chemistry", "Chemistry", "Signature program", ["SCH3U", "SCH4U", "SCH4C"], []),
-    ("biology", "Biology", "Grade 11–12", ["SBI3U", "SBI4U"], [("SBI3C", "Grade 11 College Biology")]),
+    ("biology", "Biology", "Grade 11–12", ["SBI3U", "SBI4U", "SBI3C"], []),
     ("physics", "Physics", "Grade 11–12", ["SPH3U", "SPH4U"], [("SPH4C", "Grade 12 College Physics")]),
-    ("science", "Grade 9–10 Science", "Foundations", ["SNC2D"], [("SNC1W", "Grade 9 Science"), ("SNC2P", "Grade 10 Science (applied)")]),
+    ("science", "Grade 9–10 Science", "Foundations", ["SNC1W", "SNC2D"], [("SNC2P", "Grade 10 Science (applied)")]),
 ]
 
 
@@ -242,7 +242,7 @@ def courses():
   </div>
   <p style="margin:0 0 12px;font-weight:700">Science</p>
   <div class="ladder">
-    <div class="rung"><strong>SNC1W</strong><span>Grade 9 Science</span></div><span class="arrow" aria-hidden="true">→</span>
+    <a class="rung" style="text-decoration:none" href="/snc1w-grade-9-science-tutor-ottawa/"><strong>SNC1W</strong><span>Grade 9 Science</span></a><span class="arrow" aria-hidden="true">→</span>
     <a class="rung" style="text-decoration:none" href="/snc2d-grade-10-science-tutor-ottawa/"><strong>SNC2D</strong><span>Grade 10 Science</span></a><span class="arrow" aria-hidden="true">→</span>
     <a class="rung" style="text-decoration:none" href="/sch3u-chemistry-tutor-ottawa/"><strong>SCH3U</strong><span>Grade 11 Chemistry</span></a><span class="arrow" aria-hidden="true">→</span>
     <a class="rung rung-top" style="text-decoration:none" href="/sch4u-chemistry-tutor-ottawa/"><strong>SCH4U</strong><span>Grade 12 Chemistry</span></a>
@@ -285,7 +285,7 @@ def exam_prep():
   <h2 class="h2">Ready for the exams that matter</h2>
   <p class="lead">From Ontario's Grade 9 Math assessment to university entrance tests, here and abroad.</p>
   <div class="grid-wide">
-    <article class="card"><span class="tag">Ontario · Grade 9</span><h3 class="course-title">EQAO Grade 9 Math</h3><p>The province-wide MTH1W assessment, written online. Results are part of the final course mark.</p><a class="card-link" href="/mth1w-grade-9-math-tutor-ottawa/">MTH1W details →</a></article>
+    <article class="card"><span class="tag">Ontario · Grade 9</span><h3 class="course-title">EQAO Grade 9 Math</h3><p>The province-wide MTH1W assessment, written online. Worth 20% of the final course mark from 2026–27.</p><a class="card-link" href="/how-to-prepare-for-eqao-grade-9-math/">How to prepare →</a></article>
     <article class="card"><span class="tag">US universities · Grade 11–12</span><h3 class="course-title">SAT</h3><p>Digital SAT Math: strategy plus the math behind it, with timed practice.</p></article>
     <article class="card"><span class="tag">University credit · Grade 10–12</span><h3 class="course-title">AP exams</h3><p>AP Calculus, Chemistry, Biology and Physics, aligned with your school's AP course.</p></article>
   </div>
