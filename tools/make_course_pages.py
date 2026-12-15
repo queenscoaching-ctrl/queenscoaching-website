@@ -10,7 +10,7 @@ FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfSMPITgPyIUz1aoePzP-xrCxtcTHLr
 COURSES = [
     {
         "slug": "sch4u-chemistry-tutor-ottawa",
-        "guides": [("SCH3U vs SCH4U", "/sch3u-vs-sch4u/"), ("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("Online Chemistry tutor", "/online-chemistry-tutor-ontario/")],
+        "guides": [("Taking SCH4U online or in summer school?", "/sch4u-online-course-help/"), ("SCH3U vs SCH4U", "/sch3u-vs-sch4u/"), ("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("Online Chemistry tutor", "/online-chemistry-tutor-ontario/")],
                 "code": "SCH4U", "short": "Grade 12 Chemistry",
         "title": "SCH4U Chemistry Tutor in Ottawa & Online | QueensCoaching",
         "desc": "1-on-1 Grade 12 Chemistry (SCH4U) tutoring in Ottawa and online. Every unit from organic chemistry to electrochemistry, with personalized notes and stationery included. Book a free assessment.",
@@ -36,7 +36,7 @@ COURSES = [
     },
     {
         "slug": "sch3u-chemistry-tutor-ottawa",
-        "guides": [("Is SCH3U hard?", "/is-sch3u-hard/"), ("SCH3U vs SCH4U", "/sch3u-vs-sch4u/"), ("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/")],
+        "guides": [("How to balance chemical equations", "/how-to-balance-chemical-equations/"), ("Is SCH3U hard?", "/is-sch3u-hard/"), ("SCH3U vs SCH4U", "/sch3u-vs-sch4u/"), ("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/")],
                 "code": "SCH3U", "short": "Grade 11 Chemistry",
         "title": "SCH3U Chemistry Tutor in Ottawa & Online | QueensCoaching",
         "desc": "1-on-1 Grade 11 Chemistry (SCH3U) tutoring in Ottawa and online. Master bonding, reactions, the mole, solutions and gases, with personalized notes and stationery included. Book a free assessment.",
@@ -62,7 +62,7 @@ COURSES = [
     },
     {
         "slug": "sbi4u-biology-tutor-ottawa",
-        "guides": [("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/")],
+        "guides": [("Is SBI4U hard?", "/is-sbi4u-hard/"), ("Online Biology tutor", "/online-biology-tutor-ontario/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/")],
         "code": "SBI4U", "short": "Grade 12 Biology",
         "crumb_name": "Biology", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 12 · University",
         "title": "SBI4U Biology Tutor in Ottawa & Online | QueensCoaching",
@@ -89,7 +89,7 @@ COURSES = [
     },
     {
         "slug": "mpm2d-math-tutor-ottawa",
-        "guides": [("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/"), ("Online Math tutor", "/online-math-tutor-ontario/")],
+        "guides": [("MPM2D vs MFM2P", "/mpm2d-vs-mfm2p/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/"), ("Online Math tutor", "/online-math-tutor-ontario/")],
         "code": "MPM2D", "short": "Grade 10 Math",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 10 · Advanced (academic)",
         "unit_label": "Strand",
@@ -115,7 +115,7 @@ COURSES = [
     },
     {
         "slug": "mth1w-grade-9-math-tutor-ottawa",
-        "guides": [("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/")],
+        "guides": [("Preparing for EQAO Grade 9 Math", "/how-to-prepare-for-eqao-grade-9-math/"), ("MPM2D vs MFM2P", "/mpm2d-vs-mfm2p/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/")],
         "code": "MTH1W", "short": "Grade 9 Math",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 9 · EQAO prep included",
         "unit_label": "Strand",
@@ -123,7 +123,7 @@ COURSES = [
         "desc": "1-on-1 Grade 9 Math (MTH1W) tutoring and EQAO prep in Ottawa and online. Number, algebra, data, geometry and financial literacy, with personalized notes and stationery included. Book a free assessment.",
         "h1": "Grade 9 Math (MTH1W) Tutor & EQAO Prep in Ottawa & Online",
         "intro": "Personalized 1-on-1 MTH1W coaching for Ontario's Grade 9 de-streamed Math course, including preparation for the EQAO Grade 9 Math assessment. We build the foundation every later math course depends on.",
-        "facts": [("Course", "Mathematics, Grade 9, de-streamed"), ("Assessment", "EQAO Grade 9 Math, written online, counts toward the final mark"), ("Strands", "Number, algebra, data, geometry and measurement, financial literacy"), ("Leads to", "MPM2D (academic) or MFM2P (applied)"), ("Format", "1-on-1, in person in Ottawa or online")],
+        "facts": [("Course", "Mathematics, Grade 9, de-streamed"), ("Assessment", "EQAO Grade 9 Math, written online, worth 20% of the final mark"), ("Strands", "Number, algebra, data, geometry and measurement, financial literacy"), ("Leads to", "MPM2D (academic) or MFM2P (applied)"), ("Format", "1-on-1, in person in Ottawa or online")],
         "units": [
             ("Number", "Rational numbers, powers and exponent rules, and proportional reasoning.", "fractions, decimals and percentages"),
             ("Algebra", "Expressions, equations, linear relations and coding.", "order of operations and integers"),
@@ -134,7 +134,7 @@ COURSES = [
         "plus": "EQAO Grade 9 Math practice in the online format, plus unit test and final exam prep.",
         "gap_line": "Grade 9 Math brings together everything from elementary school. Gaps in fractions, integers or percentages show up fast, so we check them in the free assessment and fix them while teaching MTH1W.",
         "faq": [
-            ("Does EQAO count toward my child's mark?", "Yes. EQAO Grade 9 Math results are included in the final MTH1W course mark. We prepare students for its online format."),
+            ("Does EQAO count toward my child's mark?", "Yes. Starting in the 2026–27 school year, EQAO Grade 9 Math is worth 20% of the final MTH1W mark. We prepare students for its online format."),
             ("What does de-streamed mean?", "Since 2021, all Ontario Grade 9 students take the same math course, MTH1W, instead of choosing academic or applied."),
             ("What comes after MTH1W?", "Most students take MPM2D (academic) in Grade 10, which leads to university math. Others take MFM2P (applied). We help you choose."),
             ("When should we start tutoring?", "Ideally at the start of Grade 9, or in the summer after Grade 8 to strengthen the basics before high school."),
@@ -170,7 +170,7 @@ COURSES = [
     },
     {
         "slug": "mcv4u-calculus-vectors-tutor-ottawa",
-        "guides": [("Is MCV4U hard?", "/is-mcv4u-hard/"), ("Is MHF4U hard?", "/is-mhf4u-hard/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("Online Math tutor", "/online-math-tutor-ontario/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "guides": [("Taking MCV4U online or in summer school?", "/mcv4u-online-course-help/"), ("Is MCV4U hard?", "/is-mcv4u-hard/"), ("Is MHF4U hard?", "/is-mhf4u-hard/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("Online Math tutor", "/online-math-tutor-ontario/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
         "code": "MCV4U", "short": "Calculus & Vectors",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 12 · University",
         "unit_label": "Strand",
@@ -223,7 +223,7 @@ COURSES = [
     },
     {
         "slug": "sch4c-college-chemistry-tutor-ottawa",
-        "guides": [("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/")],
+        "guides": [("How to balance chemical equations", "/how-to-balance-chemical-equations/"), ("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/")],
         "code": "SCH4C", "short": "Grade 12 College Chemistry",
         "badge": "Grade 12 · College",
         "title": "SCH4C College Chemistry Tutor in Ottawa & Online | QueensCoaching",
@@ -250,6 +250,7 @@ COURSES = [
     },
     {
         "slug": "sbi3u-biology-tutor-ottawa",
+        "guides": [("Online Biology tutor", "/online-biology-tutor-ontario/"), ("Is SBI4U hard?", "/is-sbi4u-hard/")],
         "code": "SBI3U", "short": "Grade 11 Biology",
         "crumb_name": "Biology", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 11 · University",
         "title": "SBI3U Biology Tutor in Ottawa & Online | QueensCoaching",
@@ -330,7 +331,7 @@ COURSES = [
     },
     {
         "slug": "snc2d-grade-10-science-tutor-ottawa",
-        "guides": [("Is SCH3U hard?", "/is-sch3u-hard/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/")],
+        "guides": [("How to balance chemical equations", "/how-to-balance-chemical-equations/"), ("Is SCH3U hard?", "/is-sch3u-hard/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/")],
         "code": "SNC2D", "short": "Grade 10 Science",
         "crumb_name": "Science", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 10 · Academic",
         "unit_label": "Strand",
@@ -357,7 +358,7 @@ COURSES = [
     },
     {
         "slug": "mfm2p-grade-10-applied-math-tutor-ottawa",
-        "guides": [("Online Math tutor", "/online-math-tutor-ontario/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "guides": [("MPM2D vs MFM2P", "/mpm2d-vs-mfm2p/"), ("Online Math tutor", "/online-math-tutor-ontario/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
         "code": "MFM2P", "short": "Grade 10 Applied Math",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 10 · Applied",
         "unit_label": "Strand",
@@ -409,6 +410,61 @@ COURSES = [
         ],
         "related": [("MCR3U", "Grade 11 Functions", "/mcr3u-functions-tutor-ottawa/"), ("MHF4U", "Advanced Functions", "/mhf4u-advanced-functions-tutor-ottawa/"), ("MCV4U", "Calculus & Vectors", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("MCF3M", "Functions & Applications", None), ("SBI4U", "Grade 12 Biology", "/sbi4u-biology-tutor-ottawa/")],
     },
+    {
+        "slug": "snc1w-grade-9-science-tutor-ottawa",
+        "guides": [("Preparing for EQAO Grade 9 Math", "/how-to-prepare-for-eqao-grade-9-math/"), ("How to balance chemical equations", "/how-to-balance-chemical-equations/"), ("How to choose a tutor", "/how-to-choose-a-tutor/")],
+        "code": "SNC1W", "short": "Grade 9 Science",
+        "crumb_name": "Science", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 9 · De-streamed",
+        "unit_label": "Strand",
+        "title": "SNC1W Grade 9 Science Tutor in Ottawa & Online | QueensCoaching",
+        "desc": "1-on-1 Grade 9 Science (SNC1W) tutoring in Ottawa and online. Ecosystems and climate change, the nature of matter, electricity and space exploration, with personalized notes and stationery included. Book a free assessment.",
+        "h1": "Grade 9 Science (SNC1W) Tutor in Ottawa & Online",
+        "intro": "Personalized 1-on-1 SNC1W coaching for the first year of high school science. We help students move from learning facts to explaining evidence, and build the study habits later sciences need. Notes and stationery included.",
+        "facts": [("Course", "Science, Grade 9, De-streamed"), ("Prerequisite", "None; taken after Grade 8"), ("Strands", "Biology, chemistry, physics, and earth and space science, with STEM skills throughout"), ("Leads to", "SNC2D (academic) or SNC2P (applied) in Grade 10"), ("Format", "1-on-1, in person in Ottawa or online")],
+        "units": [
+            ("STEM Skills, Careers & Connections", "Planning investigations, the engineering design process, coding to model ideas, and how science is used at work.", "fair tests, variables and recording data"),
+            ("Biology: Sustainable Ecosystems & Climate Change", "How matter cycles and energy flows through ecosystems, and how climate change affects their balance.", "food webs, photosynthesis and reading graphs"),
+            ("Chemistry: The Nature of Matter", "Atoms, elements and compounds, physical and chemical properties, and patterns in the periodic table.", "the particle theory and states of matter"),
+            ("Physics: Principles & Applications of Electricity", "Static and current electricity, circuits, and how we produce and use electrical energy.", "simple formulas, division and units"),
+            ("Earth & Space Science: Space Exploration", "The solar system, the universe, the Sun's effect on Earth, and the technology of space exploration.", "very large numbers and scientific notation"),
+        ],
+        "plus": "Unit test and final exam prep, a first proper lab report, and learning how to study for a high school science test.",
+        "gap_line": "Grade 9 is often the first time a science test asks \"explain why\" and expects more than one sentence. When marks slip, the cause is usually reading, note-taking or basic math with formulas, not the science itself, so we check all three in the free assessment.",
+        "faq": [
+            ("Is SNC1W the same for every student?", "Yes. Since September 2022, Ontario has had one de-streamed Grade 9 Science course, SNC1W, in place of the separate academic and applied courses. Students choose between SNC2D and SNC2P in Grade 10."),
+            ("Does SNC1W have a final exam?", "Under Ontario's policy from September 2026, Grade 9 science courses have a written exam worth 20% of the final mark. Your teen's course outline gives the date and format."),
+            ("Which part of Grade 9 Science is hardest?", "Many students find electricity the most difficult, because current, voltage and resistance cannot be seen and come with formulas. Atoms and the periodic table are the most important for later chemistry."),
+            ("Is it worth getting a tutor for Grade 9 Science?", "It depends on the student. It helps most when marks have dropped since Grade 8, when tests do not reflect what your teen knows, or when a science pathway is planned. The free assessment will tell you if help is needed."),
+        ],
+        "related": [("SNC2D", "Grade 10 Science", "/snc2d-grade-10-science-tutor-ottawa/"), ("MTH1W", "Grade 9 Math", "/mth1w-grade-9-math-tutor-ottawa/"), ("SBI3U", "Grade 11 Biology", "/sbi3u-biology-tutor-ottawa/"), ("SCH3U", "Grade 11 Chemistry", "/sch3u-chemistry-tutor-ottawa/"), ("SPH3U", "Grade 11 Physics", "/sph3u-physics-tutor-ottawa/")],
+    },
+    {
+        "slug": "sbi3c-college-biology-tutor-ottawa",
+        "guides": [("Online Biology tutor", "/online-biology-tutor-ontario/"), ("How to choose a tutor", "/how-to-choose-a-tutor/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/")],
+        "code": "SBI3C", "short": "Grade 11 College Biology",
+        "crumb_name": "Biology", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 11 · College",
+        "title": "SBI3C College Biology Tutor in Ottawa & Online | QueensCoaching",
+        "desc": "1-on-1 Grade 11 College Biology (SBI3C) tutoring in Ottawa and online. Cellular biology, microbiology, genetics, anatomy of mammals and plants, with personalized notes and stationery included. Book a free assessment.",
+        "h1": "Grade 11 College Biology (SBI3C) Tutor in Ottawa & Online",
+        "intro": "Personalized 1-on-1 SBI3C coaching for students heading toward college programs in health, animal care, food or the environment. We connect every topic to real life and make the vocabulary stick. Notes and stationery included.",
+        "facts": [("Course", "Biology, Grade 11, College Preparation"), ("Prerequisite", "SNC2D or SNC2P, Grade 10 Science"), ("Units", "5 strands, from cells to plants"), ("Useful for", "Many college health, animal care, food and environmental programs"), ("Format", "1-on-1, in person in Ottawa or online")],
+        "units": [
+            ("Cellular Biology", "Cell parts and their jobs, the molecules of life, and how substances move in and out of cells.", "Grade 10 cells and using a microscope"),
+            ("Microbiology", "Bacteria, viruses, fungi and protists: which ones harm us, which ones help us, and how infections are controlled.", "cell structure and classifying living things"),
+            ("Genetics", "Cell division, how traits are inherited, Punnett squares and genetic technologies.", "fractions, percentages and probability"),
+            ("Anatomy of Mammals", "The digestive, respiratory and circulatory systems, how they work together, and the effect of lifestyle choices.", "Grade 10 tissues, organs and systems"),
+            ("Plants in the Natural Environment", "Plant structure, growth and reproduction, and the roles plants play in ecosystems.", "photosynthesis and food webs"),
+        ],
+        "plus": "Unit test and final exam prep, practical lab and dissection write-ups, and help linking course topics to college programs.",
+        "gap_line": "SBI3C has less theory than SBI3U, but nearly as many new words. Most lost marks come from mixing up similar terms or giving one-line answers, so we check Grade 10 basics in the free assessment, then practise saying and writing full explanations.",
+        "faq": [
+            ("Can SBI3C lead to SBI4U?", "Not in the usual pathway. SBI4U requires SBI3U. If your teen may want a university program that needs Grade 12 Biology, talk to the guidance counsellor about SBI3U before choosing."),
+            ("Is there a Grade 12 college biology course after SBI3C?", "Ontario does not have a Grade 12 version of SBI3C. Students often continue with another college-level science such as SCH4C, which needs Grade 10 Science. Ask the school which Grade 12 options it offers."),
+            ("Do college nursing or health programs accept SBI3C?", "Many Ontario college health programs accept Grade 11 or 12 college or university biology, but rules differ by program, and degree programs usually ask for U courses. Check each college's admission page."),
+            ("Can you help with online or summer school SBI3C?", "Yes. We follow the Ontario SBI3C curriculum wherever the course is taken. The credit comes from the student's school."),
+        ],
+        "related": [("SBI3U", "Grade 11 Biology", "/sbi3u-biology-tutor-ottawa/"), ("SCH4C", "College Chemistry", "/sch4c-college-chemistry-tutor-ottawa/"), ("SNC2D", "Grade 10 Science", "/snc2d-grade-10-science-tutor-ottawa/"), ("MFM2P", "Grade 10 Applied Math", "/mfm2p-grade-10-applied-math-tutor-ottawa/"), ("SBI4U", "Grade 12 Biology", "/sbi4u-biology-tutor-ottawa/")],
+    },
 ]
 
 e = html.escape
@@ -440,16 +496,16 @@ NAV_COURSES = [
               ("Calculus & Vectors", "MCV4U", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Data Management", "MDM4U", "/mdm4u-data-management-tutor-ottawa/")]),
     ("Chemistry", [("Grade 11 Chemistry", "SCH3U", "/sch3u-chemistry-tutor-ottawa/"), ("Grade 12 Chemistry", "SCH4U", "/sch4u-chemistry-tutor-ottawa/"),
                    ("Grade 12 College Chemistry", "SCH4C", "/sch4c-college-chemistry-tutor-ottawa/")]),
-    ("Biology", [("Grade 11 Biology", "SBI3U", "/sbi3u-biology-tutor-ottawa/"), ("Grade 12 Biology", "SBI4U", "/sbi4u-biology-tutor-ottawa/")]),
+    ("Biology", [("Grade 11 Biology", "SBI3U", "/sbi3u-biology-tutor-ottawa/"), ("Grade 12 Biology", "SBI4U", "/sbi4u-biology-tutor-ottawa/"), ("Grade 11 College Biology", "SBI3C", "/sbi3c-college-biology-tutor-ottawa/")]),
     ("Physics", [("Grade 11 Physics", "SPH3U", "/sph3u-physics-tutor-ottawa/"), ("Grade 12 Physics", "SPH4U", "/sph4u-physics-tutor-ottawa/")]),
-    ("Science", [("Grade 10 Science", "SNC2D", "/snc2d-grade-10-science-tutor-ottawa/")]),
+    ("Science", [("Grade 9 Science", "SNC1W", "/snc1w-grade-9-science-tutor-ottawa/"), ("Grade 10 Science", "SNC2D", "/snc2d-grade-10-science-tutor-ottawa/")]),
 ]
 NAV_AREAS = [("Kanata", "/tutor-kanata-ottawa/"), ("Barrhaven", "/tutor-barrhaven-ottawa/"), ("Orléans", "/tutor-orleans-ottawa/"),
              ("Nepean", "/tutor-nepean-ottawa/"), ("Stittsville", "/tutor-stittsville-ottawa/"), ("Findlay Creek", "/tutor-findlay-creek-ottawa/"),
              ("Online, anywhere", "/online-tutoring-ontario/")]
-NAV_GUIDES = [("How to prepare for January exams", "/how-to-prepare-for-january-exams/"), ("How the top 6 average works", "/top-6-average-ontario-university/"),
-              ("Is SPH4U hard?", "/is-sph4u-hard/"), ("Is MCV4U hard?", "/is-mcv4u-hard/"), ("Is SCH3U hard?", "/is-sch3u-hard/"),
-              ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/")]
+NAV_GUIDES = [("How to prepare for January exams", "/how-to-prepare-for-january-exams/"), ("Preparing for EQAO Grade 9 Math", "/how-to-prepare-for-eqao-grade-9-math/"),
+              ("How the top 6 average works", "/top-6-average-ontario-university/"), ("Do summer or online credits count?", "/summer-school-online-credits-university-admission/"),
+              ("MPM2D vs MFM2P", "/mpm2d-vs-mfm2p/")]
 
 TOPBAR = (
     '<div class="topbar"><div class="wrap">\n'
