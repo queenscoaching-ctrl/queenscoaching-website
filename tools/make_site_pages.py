@@ -201,8 +201,8 @@ def home():
 
 # ---------------- Courses ----------------
 GROUPS = [
-    ("math", "Math", "Grade 9–12", ["MTH1W", "MPM2D", "MFM2P", "MCR3U", "MHF4U", "MCV4U", "MDM4U"],
-     [("MBF3C", "Grade 11 College Math"), ("MCF3M", "Functions & Applications"), ("MAP4C", "College Tech Math")]),
+    ("math", "Math", "Grade 9–12", ["MTH1W", "MPM2D", "MFM2P", "MCR3U", "MHF4U", "MCV4U", "MDM4U", "MBF3C", "MAP4C"],
+     [("MCF3M", "Functions & Applications")]),
     ("chemistry", "Chemistry", "Signature program", ["SCH3U", "SCH4U", "SCH4C"], []),
     ("biology", "Biology", "Grade 11–12", ["SBI3U", "SBI4U", "SBI3C"], []),
     ("physics", "Physics", "Grade 11–12", ["SPH3U", "SPH4U"], [("SPH4C", "Grade 12 College Physics")]),
@@ -287,10 +287,10 @@ def exam_prep():
   <div class="grid-wide">
     <article class="card"><span class="tag">Ontario · Grade 9</span><h3 class="course-title">EQAO Grade 9 Math</h3><p>The province-wide MTH1W assessment, written online. Worth 20% of the final course mark from 2026–27.</p><a class="card-link" href="/how-to-prepare-for-eqao-grade-9-math/">How to prepare →</a></article>
     <article class="card"><span class="tag">US universities · Grade 11–12</span><h3 class="course-title">SAT</h3><p>Digital SAT Math: strategy plus the math behind it, with timed practice.</p></article>
-    <article class="card"><span class="tag">University credit · Grade 10–12</span><h3 class="course-title">AP exams</h3><p>AP Calculus, Chemistry, Biology and Physics, aligned with your school's AP course.</p></article>
+    <article class="card"><span class="tag">University credit · Grade 10–12</span><h3 class="course-title">AP exams</h3><p>AP Calculus, Chemistry, Biology and Physics, aligned with your school's AP course.</p><a class="card-link" href="/ap-tutor-online/">AP tutoring online →</a></article>
   </div>
   <div class="pill-box" style="margin-top:28px"><h3>Also preparing students for</h3><div class="pills">
-    <span class="pill">ACT</span><span class="pill">IB Diploma (SL &amp; HL)</span><span class="pill">GCSE / IGCSE</span><span class="pill">A-levels</span><span class="pill">CBSE Class 10 &amp; 12</span><span class="pill">NEET</span><span class="pill">Scottish National 5 &amp; Higher</span><span class="pill">Waterloo math contests (Pascal to Euclid)</span><span class="pill">Avogadro &amp; Chem 13 News</span><span class="pill">Alberta diploma exams</span>
+    <span class="pill">ACT</span><a class="pill" href="/ib-tutor-online-ontario/">IB Diploma (SL &amp; HL)</a><span class="pill">GCSE / IGCSE</span><span class="pill">A-levels</span><span class="pill">CBSE Class 10 &amp; 12</span><span class="pill">NEET</span><span class="pill">Scottish National 5 &amp; Higher</span><span class="pill">Waterloo math contests (Pascal to Euclid)</span><span class="pill">Avogadro &amp; Chem 13 News</span><span class="pill">Alberta diploma exams</span>
   </div></div>
 </div></section>
 
@@ -367,7 +367,7 @@ def areas():
                      "1-on-1 Grade 9–12 Math and Science coaching in neighbourhoods across Ottawa, plus live online sessions for students across Canada and abroad.") + f'''
 <section class="section"><div class="wrap">
   <div class="grid">{cards}</div>
-  <div class="pill-box" style="margin-top:28px"><h3>Also serving</h3><div class="pills"><span class="pill">Riverside South</span><span class="pill">Downtown Ottawa</span></div></div>
+  <div class="pill-box" style="margin-top:28px"><h3>Also serving</h3><div class="pills"><span class="pill">Downtown Ottawa</span><span class="pill">Manotick</span></div></div>
 </div></section>
 
 <section id="online" class="section alt"><div class="wrap">
@@ -385,7 +385,7 @@ def areas():
 
 {cta_band()}'''
     return shell("Tutoring Areas: Ottawa In Person & Online Across Ontario | QueensCoaching",
-                 "1-on-1 Grade 9–12 Math and Science tutoring in person across Ottawa (Kanata, Barrhaven, Orléans, Nepean, Stittsville, Findlay Creek) and live online anywhere in Ontario. Book a free assessment.",
+                 "1-on-1 Grade 9–12 Math and Science tutoring in person across Ottawa (Kanata, Barrhaven, Orléans, Nepean, Stittsville, Findlay Creek, Riverside South) and live online anywhere in Ontario. Book a free assessment.",
                  "/areas/", body, ld(crumbs_ld([("Home", "/"), ("Areas", "/areas/")])), active="Areas")
 
 
