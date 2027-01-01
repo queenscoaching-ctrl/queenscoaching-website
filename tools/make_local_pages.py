@@ -118,6 +118,24 @@ AREAS = [
             ("Do you tutor students from any school near Findlay Creek?", "Yes. We tutor by Ontario course code, so we can help students from any public, Catholic, French-language or private school."),
         ],
     },
+    {
+        "slug": "tutor-riverside-south-ottawa",
+        "name": "Riverside South",
+        "title": "Math & Science Tutor in Riverside South, Ottawa | Grade 9–12 | QueensCoaching",
+        "desc": "1-on-1 high school Math, Chemistry, Biology and Physics tutoring in Riverside South, Ottawa: Grade 11 university courses such as MCR3U, SCH3U and SBI3U, and getting ready for Grade 12. In-home or online, notes and stationery included. Book a free assessment.",
+        "h1": "High School Math & Science Tutor in Riverside South",
+        "intro": "1-on-1 Grade 9–12 Math, Chemistry, Biology and Physics tutoring for Riverside South families, in your home or live online. We focus on the Grade 11 university courses that set up Grade 12, with personalized notes and stationery included.",
+        "neighbourhoods": ["Riverside South", "Barrhaven South", "Leitrim", "Manotick"],
+        "schools": [("Riverside South Secondary School", "OCDSB"), ("St. Francis Xavier High School", "OCSB")],
+        "local_angle": "Riverside South Secondary School opened in September 2025 and adds a grade each year until it becomes a Grade 7 to 12 school in September 2027, so many local students are in the first class to take Grade 11 and then Grade 12 at a brand-new school. Grade 11 is when university courses such as MCR3U, SCH3U, SBI3U and SPH3U begin, and when gaps from Grade 10 start to show. That is where we put our focus, so that the Grade 12 year, with the marks universities look at, starts on solid ground.",
+        "featured": ["mcr3u-functions-tutor-ottawa", "sch3u-chemistry-tutor-ottawa", "sbi3u-biology-tutor-ottawa", "sph3u-physics-tutor-ottawa"],
+        "faq": [
+            ("Do you come to our home in Riverside South?", "Yes. We offer in-home sessions in Riverside South and nearby communities, as well as live online sessions."),
+            ("My teen is in Grade 11 this year. Which courses matter most?", "For most university science, engineering, health and business programs, the Grade 11 U courses in math and science (MCR3U, SCH3U, SBI3U, SPH3U) are the prerequisites for the Grade 12 courses those programs ask for. Check each program's requirements with your guidance counsellor."),
+            ("Can you help my teen prepare for Grade 12 over the summer?", "Yes. The summer after Grade 11 is a good time to close gaps before MHF4U, SCH4U or SBI4U. We start with a free assessment and a written plan within 24 hours."),
+            ("Do you tutor students from any school near Riverside South?", "Yes. We tutor by Ontario course code, so we can help students from any public, Catholic, French-language or private school in Ottawa."),
+        ],
+    },
 ]
 
 BOARD = {"OCDSB": "Ottawa-Carleton District School Board", "OCSB": "Ottawa Catholic School Board"}

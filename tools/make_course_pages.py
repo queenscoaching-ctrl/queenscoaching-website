@@ -36,7 +36,7 @@ COURSES = [
     },
     {
         "slug": "sch3u-chemistry-tutor-ottawa",
-        "guides": [("How to balance chemical equations", "/how-to-balance-chemical-equations/"), ("Is SCH3U hard?", "/is-sch3u-hard/"), ("SCH3U vs SCH4U", "/sch3u-vs-sch4u/"), ("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/")],
+        "guides": [("How to do stoichiometry", "/how-to-do-stoichiometry/"), ("How to balance chemical equations", "/how-to-balance-chemical-equations/"), ("Is SCH3U hard?", "/is-sch3u-hard/"), ("SCH3U vs SCH4U", "/sch3u-vs-sch4u/"), ("Chemistry tutor in Ottawa", "/chemistry-tutor-ottawa/")],
                 "code": "SCH3U", "short": "Grade 11 Chemistry",
         "title": "SCH3U Chemistry Tutor in Ottawa & Online | QueensCoaching",
         "desc": "1-on-1 Grade 11 Chemistry (SCH3U) tutoring in Ottawa and online. Master bonding, reactions, the mole, solutions and gases, with personalized notes and stationery included. Book a free assessment.",
@@ -250,7 +250,7 @@ COURSES = [
     },
     {
         "slug": "sbi3u-biology-tutor-ottawa",
-        "guides": [("Online Biology tutor", "/online-biology-tutor-ontario/"), ("Is SBI4U hard?", "/is-sbi4u-hard/")],
+        "guides": [("Is SBI3U hard?", "/is-sbi3u-hard/"), ("Biology tutor in Ottawa", "/biology-tutor-ottawa/"), ("Online Biology tutor", "/online-biology-tutor-ontario/"), ("Is SBI4U hard?", "/is-sbi4u-hard/")],
         "code": "SBI3U", "short": "Grade 11 Biology",
         "crumb_name": "Biology", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 11 · University",
         "title": "SBI3U Biology Tutor in Ottawa & Online | QueensCoaching",
@@ -277,7 +277,7 @@ COURSES = [
     },
     {
         "slug": "mcr3u-functions-tutor-ottawa",
-        "guides": [("Is MHF4U hard?", "/is-mhf4u-hard/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "guides": [("Is MCR3U hard?", "/is-mcr3u-hard/"), ("MCR3U vs MCF3M", "/mcr3u-vs-mcf3m/"), ("Is MHF4U hard?", "/is-mhf4u-hard/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
                 "code": "MCR3U", "short": "Grade 11 Functions",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 11 · University",
         "unit_label": "Strand",
@@ -358,7 +358,7 @@ COURSES = [
     },
     {
         "slug": "mfm2p-grade-10-applied-math-tutor-ottawa",
-        "guides": [("MPM2D vs MFM2P", "/mpm2d-vs-mfm2p/"), ("Online Math tutor", "/online-math-tutor-ontario/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "guides": [("MPM2D vs MFM2P", "/mpm2d-vs-mfm2p/"), ("MCR3U vs MCF3M", "/mcr3u-vs-mcf3m/"), ("Online Math tutor", "/online-math-tutor-ontario/"), ("Exponent laws explained", "/exponent-laws-guide/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
         "code": "MFM2P", "short": "Grade 10 Applied Math",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 10 · Applied",
         "unit_label": "Strand",
@@ -384,7 +384,7 @@ COURSES = [
     },
     {
         "slug": "mdm4u-data-management-tutor-ottawa",
-        "guides": [("How the top 6 average works", "/top-6-average-ontario-university/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("Online Math tutor", "/online-math-tutor-ontario/")],
+        "guides": [("MCR3U vs MCF3M", "/mcr3u-vs-mcf3m/"), ("How the top 6 average works", "/top-6-average-ontario-university/"), ("Grade 12 courses for university", "/grade-12-courses-for-university-ontario/"), ("Online Math tutor", "/online-math-tutor-ontario/")],
         "code": "MDM4U", "short": "Data Management",
         "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 12 · University",
         "unit_label": "Strand",
@@ -440,7 +440,7 @@ COURSES = [
     },
     {
         "slug": "sbi3c-college-biology-tutor-ottawa",
-        "guides": [("Online Biology tutor", "/online-biology-tutor-ontario/"), ("How to choose a tutor", "/how-to-choose-a-tutor/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/")],
+        "guides": [("Biology tutor in Ottawa", "/biology-tutor-ottawa/"), ("Online Biology tutor", "/online-biology-tutor-ontario/"), ("How to choose a tutor", "/how-to-choose-a-tutor/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/")],
         "code": "SBI3C", "short": "Grade 11 College Biology",
         "crumb_name": "Biology", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 11 · College",
         "title": "SBI3C College Biology Tutor in Ottawa & Online | QueensCoaching",
@@ -464,6 +464,60 @@ COURSES = [
             ("Can you help with online or summer school SBI3C?", "Yes. We follow the Ontario SBI3C curriculum wherever the course is taken. The credit comes from the student's school."),
         ],
         "related": [("SBI3U", "Grade 11 Biology", "/sbi3u-biology-tutor-ottawa/"), ("SCH4C", "College Chemistry", "/sch4c-college-chemistry-tutor-ottawa/"), ("SNC2D", "Grade 10 Science", "/snc2d-grade-10-science-tutor-ottawa/"), ("MFM2P", "Grade 10 Applied Math", "/mfm2p-grade-10-applied-math-tutor-ottawa/"), ("SBI4U", "Grade 12 Biology", "/sbi4u-biology-tutor-ottawa/")],
+    },
+    {
+        "slug": "mbf3c-college-math-tutor-ottawa",
+        "guides": [("MCR3U vs MCF3M", "/mcr3u-vs-mcf3m/"), ("MPM2D vs MFM2P", "/mpm2d-vs-mfm2p/"), ("Online Math tutor", "/online-math-tutor-ontario/"), ("Math tutor in Ottawa", "/math-tutor-ottawa/")],
+        "code": "MBF3C", "short": "Grade 11 College Math",
+        "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 11 · College",
+        "unit_label": "Strand",
+        "title": "MBF3C Grade 11 College Math Tutor in Ottawa & Online | QueensCoaching",
+        "desc": "1-on-1 Grade 11 Foundations for College Mathematics (MBF3C) tutoring in Ottawa and online. Quadratic and exponential models, personal finance, geometry and trigonometry, and data, with personalized notes and stationery included. Book a free assessment.",
+        "h1": "Grade 11 College Math (MBF3C) Tutor in Ottawa & Online",
+        "intro": "Personalized 1-on-1 MBF3C coaching for Grade 11 Foundations for College Mathematics. We make the math practical, from car loans to trigonometry on a job site, and rebuild Grade 9 and 10 skills along the way. Notes and stationery included.",
+        "facts": [("Course", "Foundations for College Mathematics, Grade 11, College Preparation"), ("Prerequisite", "MFM2P, Grade 10 Applied Math"), ("Strands", "Mathematical models, personal finance, geometry and trigonometry, data management"), ("Leads to", "MAP4C, Grade 12 College Math"), ("Format", "1-on-1, in person in Ottawa or online")],
+        "units": [
+            ("Mathematical Models", "Quadratic relations in real situations, exponent rules, and exponential growth and decay with tables and graphs.", "expanding, factoring and Grade 10 parabolas"),
+            ("Personal Finance", "Simple and compound interest, comparing savings and investment options, and the real costs of buying and running a vehicle.", "percentages and substituting into formulas"),
+            ("Geometry & Trigonometry", "Nets, plans and scale models of 3D objects, the primary trig ratios, and the sine and cosine laws in acute triangles.", "ratios, rearranging formulas and Grade 10 right-triangle trig"),
+            ("Data Management", "Collecting and analysing one-variable data, measures of centre and spread, and probability in everyday situations.", "fractions, percentages and reading graphs"),
+        ],
+        "plus": "Unit test and final exam prep, word-problem strategies, calculator and spreadsheet skills, and links between each topic and college programs or trades.",
+        "gap_line": "MBF3C is practical, but money and measurement questions still need careful arithmetic and a bit of algebra. Most lost marks come from percentages, rearranging a formula or reading a long question, so we check those first and fix them as we go.",
+        "faq": [
+            ("What is MBF3C used for?", "MBF3C is a college preparation course. It leads to MAP4C in Grade 12, which many college programs and apprenticeships accept or require. Check the math requirement of each program your teen is considering."),
+            ("Can a student go from MBF3C to university math?", "Not directly. MBF3C leads to MAP4C, not to MHF4U or MDM4U. A student who may want university math should talk to the guidance counsellor about MCF3M or MCR3U instead."),
+            ("Is MBF3C easier than MCF3M?", "It has less algebra and more everyday applications such as interest and measurement, so many students find it more comfortable. Both courses still need solid Grade 9 and 10 skills."),
+            ("Can you help with MBF3C online or in summer school?", "Yes. We follow the Ontario MBF3C curriculum wherever the course is taken. The credit comes from the student's school."),
+        ],
+        "related": [("MFM2P", "Grade 10 Applied Math", "/mfm2p-grade-10-applied-math-tutor-ottawa/"), ("MAP4C", "Grade 12 College Math", "/map4c-college-math-tutor-ottawa/"), ("MCF3M", "Functions & Applications", None), ("SCH4C", "College Chemistry", "/sch4c-college-chemistry-tutor-ottawa/"), ("SBI3C", "College Biology", "/sbi3c-college-biology-tutor-ottawa/")],
+    },
+    {
+        "slug": "map4c-college-math-tutor-ottawa",
+        "guides": [("MCR3U vs MCF3M", "/mcr3u-vs-mcf3m/"), ("How to prepare for January exams", "/how-to-prepare-for-january-exams/"), ("Online Math tutor", "/online-math-tutor-ontario/")],
+        "code": "MAP4C", "short": "Grade 12 College Math",
+        "crumb_name": "Math", "crumb_href": "/courses/", "nav": "Courses", "badge": "Grade 12 · College",
+        "unit_label": "Strand",
+        "title": "MAP4C Grade 12 College Math Tutor in Ottawa & Online | QueensCoaching",
+        "desc": "1-on-1 Grade 12 Foundations for College Mathematics (MAP4C) tutoring in Ottawa and online. Exponential models and formulas, annuities, mortgages and budgets, measurement and trigonometry, and two-variable data. Notes and stationery included. Book a free assessment.",
+        "h1": "Grade 12 College Math (MAP4C) Tutor in Ottawa & Online",
+        "intro": "Personalized 1-on-1 MAP4C coaching for Grade 12 Foundations for College Mathematics, the last high school math course for many college and apprenticeship pathways. We connect each strand to real decisions and make sure the basics are solid before college. Notes and stationery included.",
+        "facts": [("Course", "Foundations for College Mathematics, Grade 12, College Preparation"), ("Prerequisite", "MBF3C or MCF3M"), ("Strands", "Mathematical models, personal finance, geometry and trigonometry, data management"), ("Useful for", "Many college business, health, technology and trades programs"), ("Format", "1-on-1, in person in Ottawa or online")],
+        "units": [
+            ("Mathematical Models", "Solving exponential equations, rearranging formulas used at work, and choosing linear, quadratic or exponential models for real data.", "exponent laws and solving equations"),
+            ("Personal Finance", "Annuities, mortgages and loans, comparing renting and owning, and building a realistic budget.", "compound interest and percentages from Grade 11"),
+            ("Geometry & Trigonometry", "Measurement in metric and imperial units, area and volume of composite shapes, and trigonometry in acute triangles.", "unit conversions and the sine and cosine laws"),
+            ("Data Management", "Two-variable data, scatter plots and lines of best fit, and judging claims made with statistics in the media.", "graphing and the equation of a line"),
+        ],
+        "plus": "Unit test and final exam prep, spreadsheet and financial calculator skills, and help checking the math requirement for college applications.",
+        "gap_line": "MAP4C pulls together years of practical math. Students who struggle usually have one older gap, such as exponent rules, unit conversions or rearranging formulas, so we find it in the free assessment and fix it while we cover the course.",
+        "faq": [
+            ("Which college programs need MAP4C?", "Many college business, health, technology and trades programs ask for a Grade 12 college or university math credit, and MAP4C often meets it. Some technology programs prefer MCT4C. Check each program's admission page."),
+            ("Can MAP4C be taken after MCF3M?", "Yes. The prerequisite is MBF3C or MCF3M, so students from either Grade 11 course can take it."),
+            ("Does MAP4C count for university?", "MAP4C is a college preparation course, so most university programs do not accept it as a Grade 12 U or M course. Students considering university should look at MDM4U, MHF4U or MCV4U."),
+            ("Can you help with MAP4C online or in summer school?", "Yes. We follow the Ontario MAP4C curriculum wherever the course is taken. The credit comes from the student's school."),
+        ],
+        "related": [("MBF3C", "Grade 11 College Math", "/mbf3c-college-math-tutor-ottawa/"), ("MCF3M", "Functions & Applications", None), ("MDM4U", "Data Management", "/mdm4u-data-management-tutor-ottawa/"), ("SCH4C", "College Chemistry", "/sch4c-college-chemistry-tutor-ottawa/"), ("MFM2P", "Grade 10 Applied Math", "/mfm2p-grade-10-applied-math-tutor-ottawa/")],
     },
 ]
 
@@ -493,7 +547,8 @@ WA_ICON = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidd
 NAV_COURSES = [
     ("Math", [("Grade 9 Math", "MTH1W", "/mth1w-grade-9-math-tutor-ottawa/"), ("Grade 10 Math", "MPM2D", "/mpm2d-math-tutor-ottawa/"), ("Grade 10 Applied Math", "MFM2P", "/mfm2p-grade-10-applied-math-tutor-ottawa/"),
               ("Grade 11 Functions", "MCR3U", "/mcr3u-functions-tutor-ottawa/"), ("Advanced Functions", "MHF4U", "/mhf4u-advanced-functions-tutor-ottawa/"),
-              ("Calculus & Vectors", "MCV4U", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Data Management", "MDM4U", "/mdm4u-data-management-tutor-ottawa/")]),
+              ("Calculus & Vectors", "MCV4U", "/mcv4u-calculus-vectors-tutor-ottawa/"), ("Data Management", "MDM4U", "/mdm4u-data-management-tutor-ottawa/"),
+              ("Grade 11 College Math", "MBF3C", "/mbf3c-college-math-tutor-ottawa/"), ("Grade 12 College Math", "MAP4C", "/map4c-college-math-tutor-ottawa/")]),
     ("Chemistry", [("Grade 11 Chemistry", "SCH3U", "/sch3u-chemistry-tutor-ottawa/"), ("Grade 12 Chemistry", "SCH4U", "/sch4u-chemistry-tutor-ottawa/"),
                    ("Grade 12 College Chemistry", "SCH4C", "/sch4c-college-chemistry-tutor-ottawa/")]),
     ("Biology", [("Grade 11 Biology", "SBI3U", "/sbi3u-biology-tutor-ottawa/"), ("Grade 12 Biology", "SBI4U", "/sbi4u-biology-tutor-ottawa/"), ("Grade 11 College Biology", "SBI3C", "/sbi3c-college-biology-tutor-ottawa/")]),
@@ -502,9 +557,9 @@ NAV_COURSES = [
 ]
 NAV_AREAS = [("Kanata", "/tutor-kanata-ottawa/"), ("Barrhaven", "/tutor-barrhaven-ottawa/"), ("Orléans", "/tutor-orleans-ottawa/"),
              ("Nepean", "/tutor-nepean-ottawa/"), ("Stittsville", "/tutor-stittsville-ottawa/"), ("Findlay Creek", "/tutor-findlay-creek-ottawa/"),
-             ("Online, anywhere", "/online-tutoring-ontario/")]
+             ("Riverside South", "/tutor-riverside-south-ottawa/"), ("Online, anywhere", "/online-tutoring-ontario/")]
 NAV_GUIDES = [("How to prepare for January exams", "/how-to-prepare-for-january-exams/"), ("Preparing for EQAO Grade 9 Math", "/how-to-prepare-for-eqao-grade-9-math/"),
-              ("How the top 6 average works", "/top-6-average-ontario-university/"), ("Do summer or online credits count?", "/summer-school-online-credits-university-admission/"),
+              ("How the top 6 average works", "/top-6-average-ontario-university/"), ("MCR3U vs MCF3M", "/mcr3u-vs-mcf3m/"),
               ("MPM2D vs MFM2P", "/mpm2d-vs-mfm2p/")]
 
 TOPBAR = (
@@ -598,7 +653,7 @@ FOOTER = '''<footer class="site-footer">
   <div class="wrap footer-legal">
     <p>Disclaimer: Results vary by learner. QueensCoaching is an independent tutoring service and is not affiliated with any school board, university or exam body, including EQAO, College Board, ACT, the International Baccalaureate Organization, Cambridge, CBSE, Qualifications Scotland or the University of Waterloo. Exam names are trademarks of their owners.</p>
     <p>Privacy: this site uses Google Analytics to count visits and see which pages help families most. We never sell your information.</p>
-    <p>© 2026 QueensCoaching</p>
+    <p>© 2027 QueensCoaching</p>
   </div>
 </footer>'''
 
